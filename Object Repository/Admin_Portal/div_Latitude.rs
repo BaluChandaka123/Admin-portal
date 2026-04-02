@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Latitude</name>
+   <tag></tag>
+   <elementGuidId>fb82fb7a-c956-44ab-8316-de8db42408bf</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='pay-aw']/div[8]/main/div/div/div[3]/div/div/div[2]/form/div[5]/div/div/div/div/div/div/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.v-input.v-text-field.v-text-field--enclosed.v-text-field--outline.v-input--is-label-active.v-input--is-dirty.v-input--is-focused.theme--light.primary--text > div.v-input__control > div.v-input__slot > div.v-text-field__slot</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>div >> internal:has-text=/^Latitude\*$/ >> nth=3</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>982989ec-3aa7-4b8b-b1e2-61a16f958486</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-text-field__slot</value>
+      <webElementGuid>8eb74d7e-7ff4-4907-8a47-496cbf10fe18</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Latitude*</value>
+      <webElementGuid>537fdc9c-86de-44fd-b908-ed682a175a49</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;layout row&quot;]/div[@class=&quot;flex xs12&quot;]/div[@class=&quot;ma-3 v-card v-sheet theme--light&quot;]/div[@class=&quot;mdl-card__supporting-text&quot;]/form[@class=&quot;v-form pa-3&quot;]/div[@class=&quot;container ma-0&quot;]/div[@class=&quot;layout&quot;]/div[@class=&quot;layout&quot;]/div[@class=&quot;flex xs12 md12&quot;]/div[@class=&quot;v-input v-text-field v-text-field--enclosed v-text-field--outline v-input--is-label-active v-input--is-dirty v-input--is-focused theme--light primary--text&quot;]/div[@class=&quot;v-input__control&quot;]/div[@class=&quot;v-input__slot&quot;]/div[@class=&quot;v-text-field__slot&quot;]</value>
+      <webElementGuid>9f44ec34-8281-4af1-81f0-71a071861cb0</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pay-aw']/div[8]/main/div/div/div[3]/div/div/div[2]/form/div[5]/div/div/div/div/div/div/div</value>
+      <webElementGuid>60741421-8f70-4cec-ac6c-7ec5c3e30e45</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Airport'])[2]/following::div[36]</value>
+      <webElementGuid>77f20e3b-9c49-4525-8d87-0991d5f76f64</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Contact'])[2]/preceding::div[11]</value>
+      <webElementGuid>f1fc6f30-2949-466b-bf63-dd3bf28d96e9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='UPDATE'])[1]/preceding::div[26]</value>
+      <webElementGuid>e50f5ab3-aad9-4dab-9986-9d39875343c3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//form/div[5]/div/div/div/div/div/div/div</value>
+      <webElementGuid>79919ebc-f95b-46e4-98c8-537adba5cede</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Latitude*' or . = 'Latitude*')]</value>
+      <webElementGuid>eddf7d23-07fa-4cf3-92fd-604388424bad</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

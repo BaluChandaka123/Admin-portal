@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>label_Enable Web Payment</name>
+   <tag></tag>
+   <elementGuidId>4e819637-feeb-4090-88c2-342e16de84af</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='pay-aw']/div[22]/main/div/div/div[4]/div/div/div/div/div/div/div[8]/div/div/label</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>label</value>
+      <webElementGuid>1b517b41-cfc5-4f18-85c8-e799d4f57902</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>c54c7cef-7db0-4a8a-a6f1-3a55e6a36783</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-label theme--light</value>
+      <webElementGuid>dfdaace0-8832-45bc-bf64-de990077b249</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Enable Web Payment</value>
+      <webElementGuid>a3829a87-fdf1-4139-bbb5-ba296208ba5b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;flex xs12&quot;]/div[@class=&quot;v-card v-sheet theme--light white&quot;]/div[@class=&quot;layout row wrap align-center&quot;]/div[@class=&quot;flex xs12 md6&quot;]/div[@class=&quot;v-card v-card--flat v-sheet theme--light&quot;]/div[@class=&quot;v-card__text&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;v-input v-input--selection-controls v-input--switch v-input--hide-details theme--light&quot;]/div[@class=&quot;v-input__control&quot;]/div[@class=&quot;v-input__slot&quot;]/label[@class=&quot;v-label theme--light&quot;]</value>
+      <webElementGuid>e6dc80ac-2081-48b8-b353-be338ff1bc82</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pay-aw']/div[22]/main/div/div/div[4]/div/div/div/div/div/div/div[8]/div/div/label</value>
+      <webElementGuid>516675e4-181a-4e90-8996-66431dcc3102</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Enable Web Payment']/parent::*</value>
+      <webElementGuid>9f5fec13-6ab3-47b6-a2b6-fe6faa2f205e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[8]/div/div/label</value>
+      <webElementGuid>8de88a81-c145-4204-bf2d-5443a355a1e7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//label[(text() = 'Enable Web Payment' or . = 'Enable Web Payment')]</value>
+      <webElementGuid>6840a94f-db81-43d5-bef0-42c7502820cd</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

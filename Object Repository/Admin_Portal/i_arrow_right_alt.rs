@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_arrow_right_alt</name>
+   <tag></tag>
+   <elementGuidId>aa4f087a-f499-4408-9ad6-5ace71ff62e0</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//i[normalize-space()='arrow_right_alt']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a.v-btn.v-btn--floating.v-btn--outline.v-btn--depressed.v-btn--small.theme--light.primary--text > div.v-btn__content > i.v-icon.material-icons.theme--light</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;2795 Diksha Parking&quot;i] >> internal:role=link</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>b69160e2-fa90-49c6-afd6-05bd30659820</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>2c5d7d1b-7844-4606-a99d-9214a8099e24</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-icon material-icons theme--light</value>
+      <webElementGuid>47dc7c42-cf3c-4479-827b-96716b208940</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>arrow_right_alt</value>
+      <webElementGuid>785a906a-4496-4170-b59b-b9c106d49841</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;layout row&quot;]/div[@class=&quot;flex xs12&quot;]/div[@class=&quot;v-card v-sheet theme--light&quot;]/div[@class=&quot;v-card__text&quot;]/div[@class=&quot;elevation-1&quot;]/div[@class=&quot;v-table__overflow&quot;]/table[@class=&quot;v-datatable v-table theme--light&quot;]/tbody[1]/tr[1]/td[@class=&quot;text-xs-center&quot;]/a[@class=&quot;v-btn v-btn--floating v-btn--outline v-btn--depressed v-btn--small theme--light primary--text&quot;]/div[@class=&quot;v-btn__content&quot;]/i[@class=&quot;v-icon material-icons theme--light&quot;]</value>
+      <webElementGuid>0c724a12-5c0e-4db7-98b3-2438988649de</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pay-aw']/div[12]/main/div/div/div[2]/div/div/div[3]/div/div/table/tbody/tr/td[3]/a/div/i</value>
+      <webElementGuid>a695d0d4-ad8a-4396-bfd4-6109841ff0a2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Diksha Parking'])[1]/following::i[1]</value>
+      <webElementGuid>a94783a9-dde9-4098-8662-e1616d4e2639</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Action'])[1]/following::i[1]</value>
+      <webElementGuid>f0d2bfca-91b9-4396-bf17-6089c8aab4eb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='arrow_right_alt']/parent::*</value>
+      <webElementGuid>74eb299d-3bec-4b80-b7dd-c215de1257a9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[3]/a/div/i</value>
+      <webElementGuid>66d668d7-b575-4609-8624-598a49316b17</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//i[(text() = 'arrow_right_alt' or . = 'arrow_right_alt')]</value>
+      <webElementGuid>4c20e231-22dd-479d-827a-1807da1ee8c2</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

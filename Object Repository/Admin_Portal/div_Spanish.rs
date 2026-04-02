@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Spanish</name>
+   <tag></tag>
+   <elementGuidId>87eb3b8b-d414-46aa-bba4-7ecfc72bbb62</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='pay-aw']/div[6]/div/div/div[2]/a/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div:nth-of-type(2) > a.v-list__tile.v-list__tile--link.theme--light > div.v-list__tile__content</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>a >> internal:has-text=&quot;Spanish&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>beaaa2e1-aca6-462e-a4eb-ff623c467d16</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-list__tile__content</value>
+      <webElementGuid>e31ab8d2-15b1-46fb-971a-7dbfbd252c0e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Spanish</value>
+      <webElementGuid>1f09ed37-7c89-4b4c-9f55-83cff3e7b2c2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;v-menu__content theme--light v-menu__content--fixed menuable__content__active&quot;]/div[@class=&quot;v-select-list v-card theme--light&quot;]/div[@class=&quot;v-list theme--light&quot;]/div[2]/a[@class=&quot;v-list__tile v-list__tile--link theme--light&quot;]/div[@class=&quot;v-list__tile__content&quot;]</value>
+      <webElementGuid>5d93d029-68a5-4238-ac7d-1f486c985638</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pay-aw']/div[6]/div/div/div[2]/a/div</value>
+      <webElementGuid>c8f4f87c-68a6-4009-8789-4c232c0715d2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='English'])[2]/following::div[2]</value>
+      <webElementGuid>9dfa47d5-a98a-4234-b73d-77b3101a4e4d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='update'])[1]/following::div[8]</value>
+      <webElementGuid>38ffc52e-65f5-4a54-88ec-d45726f4a4b6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Change Password'])[1]/preceding::div[2]</value>
+      <webElementGuid>396baa5d-1241-4c48-a4ef-cb6ac438fed2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[6]/div/div/div[2]/a/div</value>
+      <webElementGuid>11e89650-80f0-4203-9d60-1328b3f74991</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Spanish' or . = 'Spanish')]</value>
+      <webElementGuid>6f1ef51c-51ac-4716-9078-5287022b478c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

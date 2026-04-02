@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_arrow_right_alt_2</name>
+   <tag></tag>
+   <elementGuidId>9b88c0e0-26e2-4f5c-a88e-565519b18e75</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>tr:nth-of-type(2) > td.text-xs-center > a.v-btn.v-btn--floating.v-btn--outline.v-btn--depressed.v-btn--small.theme--light.primary--text > div.v-btn__content > i.v-icon.material-icons.theme--dark</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='pay-aw']/div[11]/main/div/div/div[3]/div[2]/div/table/tbody/tr[2]/td[7]/a/div/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>f51ae449-d4d3-4451-adf4-7fd605482a84</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>76d65235-53c4-4f21-8922-849f16c36ef3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-icon material-icons theme--dark</value>
+      <webElementGuid>53ce7950-5d9a-4e9e-844e-2659d0a74cf5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>arrow_right_alt</value>
+      <webElementGuid>7feee890-4695-4037-b609-af4e82740688</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;v-card v-sheet theme--light&quot;]/div[2]/div[@class=&quot;v-table__overflow&quot;]/table[@class=&quot;v-datatable v-table theme--light&quot;]/tbody[1]/tr[2]/td[@class=&quot;text-xs-center&quot;]/a[@class=&quot;v-btn v-btn--floating v-btn--outline v-btn--depressed v-btn--small theme--light primary--text&quot;]/div[@class=&quot;v-btn__content&quot;]/i[@class=&quot;v-icon material-icons theme--dark&quot;]</value>
+      <webElementGuid>db70c702-07fa-46da-9970-780eb180d763</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pay-aw']/div[11]/main/div/div/div[3]/div[2]/div/table/tbody/tr[2]/td[7]/a/div/i</value>
+      <webElementGuid>aeb4fb29-d8a7-4ad7-95dd-e68b51d12bdc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='manager'])[1]/following::i[2]</value>
+      <webElementGuid>ccc10ac2-ef68-4a28-b790-2b59924f99c6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Manager'])[1]/following::i[2]</value>
+      <webElementGuid>680e6350-e305-4c09-aa87-17625d62b3ad</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//tr[2]/td[7]/a/div/i</value>
+      <webElementGuid>866aed91-05e9-445d-a35c-9525ba92ee8b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//i[(text() = 'arrow_right_alt' or . = 'arrow_right_alt')]</value>
+      <webElementGuid>51967f4e-5a2e-40f9-8cb4-b28e2c609e02</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

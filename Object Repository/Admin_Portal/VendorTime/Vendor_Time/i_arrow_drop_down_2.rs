@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_arrow_drop_down_2</name>
+   <tag></tag>
+   <elementGuidId>ffaab83d-d2fd-464e-8996-fd57e78b9f72</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.flex.timePicker.xs12.md4 > div.v-input.v-text-field.v-text-field--enclosed.v-text-field--outline.v-input--is-label-active.v-input--is-dirty.v-input--is-readonly.theme--light > div.v-input__append-outer > div.v-input__icon.v-input__icon--append-outer > i.v-icon.v-icon--link.material-icons.theme--light</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//form[@id='form']/div/div/div[3]/div/div[2]/div/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>95e202f0-b0b0-489f-a0c2-04a7c2296e1f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>69077428-6e46-49a1-8426-f304dfa1ca4d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-icon v-icon--link material-icons theme--light</value>
+      <webElementGuid>0532fbae-e33d-4c63-bb8c-dd739ac997a0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>arrow_drop_down</value>
+      <webElementGuid>19a7deb4-809b-4ce8-b040-34cc57a6c536</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;layout row&quot;]/div[@class=&quot;flex&quot;]/div[@class=&quot;ma-3 v-card v-sheet theme--light&quot;]/div[@class=&quot;mdl-card__supporting-text&quot;]/form[@id=&quot;form&quot;]/div[@class=&quot;container&quot;]/div[@class=&quot;layout&quot;]/div[@class=&quot;flex timePicker xs12 md4&quot;]/div[@class=&quot;v-input v-text-field v-text-field--enclosed v-text-field--outline v-input--is-label-active v-input--is-dirty v-input--is-readonly theme--light&quot;]/div[@class=&quot;v-input__append-outer&quot;]/div[@class=&quot;v-input__icon v-input__icon--append-outer&quot;]/i[@class=&quot;v-icon v-icon--link material-icons theme--light&quot;]</value>
+      <webElementGuid>596819cd-b688-4e3d-bc61-b8fffb0beef3</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='form']/div/div/div[3]/div/div[2]/div/i</value>
+      <webElementGuid>a3ebc0cd-0626-4d45-aa5d-7645b73270dd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Edit OpenTime'])[2]/following::i[6]</value>
+      <webElementGuid>b2237bd0-b639-4e3a-972b-e4fa153c1cd7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='OPEN TIME'])[1]/following::i[6]</value>
+      <webElementGuid>18212eb6-089a-4476-9011-6892429f045c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='UPDATE'])[1]/preceding::i[37]</value>
+      <webElementGuid>ba9efcad-1abb-44d7-965f-284e9ca23a09</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div[2]/div/i</value>
+      <webElementGuid>7a7e06d9-8cba-4bad-8981-89ae8128a19a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//i[(text() = 'arrow_drop_down' or . = 'arrow_drop_down')]</value>
+      <webElementGuid>937e0f0f-ee06-4d74-ba46-c2e550ce09a6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

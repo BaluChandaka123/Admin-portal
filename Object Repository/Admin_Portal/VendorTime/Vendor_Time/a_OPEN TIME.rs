@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_OPEN TIME</name>
+   <tag></tag>
+   <elementGuidId>aaa978d4-0c93-4831-9698-5df6f6fa7a3e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='pay-aw']/div[13]/main/div/div/div[3]/div/div/div/div[2]/a</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>94a2769d-6f1f-4a55-9f13-2b825bd63ea8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/search/vendor/outlets/timings?queryString=29750</value>
+      <webElementGuid>117cadb6-44ff-4981-961b-06af7fdb9415</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-tabs__item v-tabs__item--active</value>
+      <webElementGuid>408db774-d7f5-48ba-acb4-74fb02b8b104</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-previous-position</name>
+      <type>Main</type>
+      <value>static</value>
+      <webElementGuid>11cd0936-e1d1-4c40-9150-7499294f1c81</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> OPEN TIME</value>
+      <webElementGuid>f2778af3-854c-4d4d-8ee9-b5287aa8de52</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;v-tabs&quot;]/div[@class=&quot;v-tabs__bar theme--light white&quot;]/div[@class=&quot;v-tabs__wrapper&quot;]/div[@class=&quot;v-tabs__container v-tabs__container--grow&quot;]/div[@class=&quot;v-tabs__div&quot;]/a[@class=&quot;v-tabs__item v-tabs__item--active&quot;]</value>
+      <webElementGuid>ff88c44d-fef5-464a-b26c-b0cd9d17b87a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pay-aw']/div[13]/main/div/div/div[3]/div/div/div/div[2]/a</value>
+      <webElementGuid>1d9cb65b-ec68-4f9b-a9b8-5d18ffb824e1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>(//a[contains(text(),'OPEN TIME')])[2]</value>
+      <webElementGuid>4ab82b1d-1d06-4d00-90da-1aa38480c4d9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Voice Call Notification'])[1]/following::a[1]</value>
+      <webElementGuid>bd420fac-c772-4566-a631-40a232474f79</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='TIME'])[1]/following::a[2]</value>
+      <webElementGuid>941cdab3-6810-4769-a919-23106522b5b0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='EDIT'])[1]/preceding::a[1]</value>
+      <webElementGuid>ff543042-430d-465f-b0a9-f29800f3dd2b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='OPEN TIME'])[3]/preceding::a[2]</value>
+      <webElementGuid>93bc249d-689b-41f3-86f1-e173da86f2db</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>(//a[contains(@href, '/search/vendor/outlets/timings?queryString=29750')])[4]</value>
+      <webElementGuid>a5b58d46-b178-48a5-b22b-2c8111e53f0a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div/div/div[2]/a</value>
+      <webElementGuid>61bb3d6a-3123-4039-a127-b48ee9b8d423</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/search/vendor/outlets/timings?queryString=29750' and (text() = ' OPEN TIME' or . = ' OPEN TIME')]</value>
+      <webElementGuid>bceaebd1-7b9a-415f-97cc-8e7aebd7d50a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

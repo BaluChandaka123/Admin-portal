@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_TIME SLOTS - AUTO BANK OUT_v-input--sel_c62dbd_15</name>
+   <tag></tag>
+   <elementGuidId>11886393-95fa-473f-9b2c-e08e7fa3b325</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div:nth-of-type(14) > a.v-list__tile.v-list__tile--link.theme--light > div.v-list__tile__action > div.v-input.v-input--selection-controls.v-input--checkbox.theme--light > div.v-input__control > div.v-input__slot > div.v-input--selection-controls__input > div.v-input--selection-controls__ripple</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='pay-aw']/div[7]/main/div/div/div[3]/div/div[5]/div/div[14]/a/div/div/div/div/div/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;check_box_outline_blank 01:00 PM&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>a860f09b-7594-4743-a2a8-58ede2e4e147</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-input--selection-controls__ripple</value>
+      <webElementGuid>963932e8-a362-417d-a2c4-2c1c8f49a39a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;flex xs12 md12&quot;]/div[@class=&quot;v-card v-sheet theme--light&quot;]/div[@class=&quot;v-card__text&quot;]/div[@class=&quot;v-list v-list--subheader theme--light&quot;]/div[14]/a[@class=&quot;v-list__tile v-list__tile--link theme--light&quot;]/div[@class=&quot;v-list__tile__action&quot;]/div[@class=&quot;v-input v-input--selection-controls v-input--checkbox theme--light&quot;]/div[@class=&quot;v-input__control&quot;]/div[@class=&quot;v-input__slot&quot;]/div[@class=&quot;v-input--selection-controls__input&quot;]/div[@class=&quot;v-input--selection-controls__ripple&quot;]</value>
+      <webElementGuid>e7aad846-52c8-4eea-b0be-b53d70aa0921</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pay-aw']/div[7]/main/div/div/div[3]/div/div[5]/div/div[14]/a/div/div/div/div/div/div</value>
+      <webElementGuid>0e63fdec-8104-4db2-83ab-c1c1f4de9ce7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='TIME SLOTS - AUTO BANK OUT'])[1]/following::div[152]</value>
+      <webElementGuid>885f2592-ad76-476b-92a5-40726fe45a4c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Aruba Bank'])[1]/following::div[160]</value>
+      <webElementGuid>a60157ba-0447-4f1f-b782-4159874bf5ab</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='SAVE'])[1]/preceding::div[115]</value>
+      <webElementGuid>a3bae1a4-daa4-4c70-a689-b717845fc8c1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[14]/a/div/div/div/div/div/div</value>
+      <webElementGuid>094e61e3-4e91-4765-9fd1-000e76803cc8</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

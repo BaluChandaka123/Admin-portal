@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div__v-time-picker-clock__hand primary lighten-1_2</name>
+   <tag></tag>
+   <elementGuidId>28273d10-48ac-4439-931d-2baabd1db77c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.v-menu__content.theme--light.menuable__content__active > div.v-picker.v-card.v-picker--time.theme--light > div.v-picker__body.theme--light > div.v-time-picker-clock__container > div.v-time-picker-clock.theme--light > div.v-time-picker-clock__inner > div.v-time-picker-clock__hand.primary.lighten-1</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='pay-aw']/div[14]/div/div[2]/div/div/div/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>4c536882-4edd-4cfd-9ac9-eb36b7cac3e8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-time-picker-clock__hand primary lighten-1</value>
+      <webElementGuid>1310d9e8-9d67-4cdc-bcc2-a35c583b037a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;v-menu__content theme--light menuable__content__active&quot;]/div[@class=&quot;v-picker v-card v-picker--time theme--light&quot;]/div[@class=&quot;v-picker__body theme--light&quot;]/div[@class=&quot;v-time-picker-clock__container&quot;]/div[@class=&quot;v-time-picker-clock theme--light&quot;]/div[@class=&quot;v-time-picker-clock__inner&quot;]/div[@class=&quot;v-time-picker-clock__hand primary lighten-1&quot;]</value>
+      <webElementGuid>c8bd94f3-8d93-4543-b41a-6e293d963823</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pay-aw']/div[14]/div/div[2]/div/div/div/div</value>
+      <webElementGuid>cf80c9f3-01f2-43d9-ae8a-9c5e8813c1f0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[14]/div/div[2]/div/div/div/div</value>
+      <webElementGuid>7ec05d75-b84b-4c96-a37f-863ecb7181c9</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

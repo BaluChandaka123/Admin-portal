@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Business_ShowAll</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c5c2a89b-b47e-431b-b697-ce80b9fc92b9</testCaseGuid>
+</TestCaseEntity>

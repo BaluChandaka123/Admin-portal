@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Transfer</name>
+   <tag></tag>
+   <elementGuidId>32fc6917-6a52-44bc-b455-bbb2cb9b9abd</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.v-menu__content.theme--light.menuable__content__active > div.v-select-list.v-card.theme--light > div.v-list.theme--light > div:nth-of-type(6) > a.v-list__tile.v-list__tile--link.theme--light > div.v-list__tile__content</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[(text() = 'Transfer' or . = 'Transfer')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>56bd8ab5-3f45-46d7-81ad-76d5c4c898ed</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-list__tile__content</value>
+      <webElementGuid>5e0ab538-f23a-4730-ac25-fee84d38c959</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Transfer</value>
+      <webElementGuid>d9d59e00-c2e7-4d2d-baf3-85417caac084</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;v-menu__content theme--light menuable__content__active&quot;]/div[@class=&quot;v-select-list v-card theme--light&quot;]/div[@class=&quot;v-list theme--light&quot;]/div[6]/a[@class=&quot;v-list__tile v-list__tile--link theme--light&quot;]/div[@class=&quot;v-list__tile__content&quot;]</value>
+      <webElementGuid>13305d0e-7e9c-44d8-a908-a888780b4d00</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pay-aw']/div[9]/div/div/div[6]/a/div</value>
+      <webElementGuid>c28b3fba-517f-4abd-a4e1-b32e0f04e922</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Bill Payment'])[1]/following::div[2]</value>
+      <webElementGuid>4589cca7-f266-44a1-9b49-d8e8ea5b7056</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Recharge'])[1]/following::div[5]</value>
+      <webElementGuid>e51c712b-81f5-4c04-b565-b94eba306b0d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Good Deeds'])[1]/preceding::div[2]</value>
+      <webElementGuid>4cff5e93-b12a-4f6d-b753-c55e3892651a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[9]/div/div/div[6]/a/div</value>
+      <webElementGuid>e3c3f38d-2f87-4ed6-99ca-582142b3f770</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Transfer' or . = 'Transfer')]</value>
+      <webElementGuid>9ad92159-f00c-4800-85f4-fe1367d3cf37</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

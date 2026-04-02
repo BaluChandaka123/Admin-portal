@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_manager_1</name>
+   <tag></tag>
+   <elementGuidId>e7d208ed-e5bd-4f8d-8d4b-93dc5479e16a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>a.v-list__tile.v-list__tile--link.v-list__tile--active.theme--light.primary--text > div.v-list__tile__content</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='pay-aw']/div[5]/div/div/div[3]/a/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>2112519e-7c78-482b-9aab-2373cf242644</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-list__tile__content</value>
+      <webElementGuid>28219ea9-f95b-4461-b163-9d99a0d16e11</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>manager</value>
+      <webElementGuid>42fe92f2-27fc-4bb1-ab6a-cffce680824e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;v-menu__content theme--light menuable__content__active&quot;]/div[@class=&quot;v-select-list v-card theme--light&quot;]/div[@class=&quot;v-list theme--light&quot;]/div[@class=&quot;primary--text&quot;]/a[@class=&quot;v-list__tile v-list__tile--link v-list__tile--active theme--light primary--text&quot;]/div[@class=&quot;v-list__tile__content&quot;]</value>
+      <webElementGuid>d5b1bdab-3bcd-4011-9e7c-09d27b5094b8</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pay-aw']/div[5]/div/div/div[3]/a/div</value>
+      <webElementGuid>7ad5c41c-bb51-4af5-86c4-e1649576de77</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='supervisor'])[1]/following::div[2]</value>
+      <webElementGuid>f36f082a-0684-4d23-a69d-6e3cfe20579c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='owner'])[1]/following::div[5]</value>
+      <webElementGuid>b168aea6-1564-457c-8959-2e7e2c71e01e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='driver'])[1]/preceding::div[2]</value>
+      <webElementGuid>fced4545-a6ed-4b35-9d12-06358a355f98</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/a/div</value>
+      <webElementGuid>365b7e29-6b77-41ae-a300-af79d4dfcb3f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'manager' or . = 'manager')]</value>
+      <webElementGuid>f681c65e-89cf-407d-857c-53721c8998ef</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Soca</name>
+   <tag></tag>
+   <elementGuidId>3c46cb57-5920-483f-88ea-21598b690e41</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.v-menu__content.theme--light.menuable__content__active > div.v-select-list.v-card.theme--light > div.v-list.theme--light > div > a.v-list__tile.v-list__tile--link.theme--light > div.v-list__tile__content > div.v-list__tile__title</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[(text() = 'Soca' or . = 'Soca')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>bf3fa37c-37db-4c97-b834-6f6aadbe9fb3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-list__tile__title</value>
+      <webElementGuid>3aab83fe-56f4-412c-9ef5-c8fdc4e16758</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Soca</value>
+      <webElementGuid>e1dcc1fe-7c9e-492c-82e4-4d337eba8f5f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;v-menu__content theme--light menuable__content__active&quot;]/div[@class=&quot;v-select-list v-card theme--light&quot;]/div[@class=&quot;v-list theme--light&quot;]/div[1]/a[@class=&quot;v-list__tile v-list__tile--link theme--light&quot;]/div[@class=&quot;v-list__tile__content&quot;]/div[@class=&quot;v-list__tile__title&quot;]</value>
+      <webElementGuid>07218d71-3326-4e4e-ba40-4879ddea7e0c</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pay-aw']/div[8]/div/div/div/a/div/div</value>
+      <webElementGuid>8fe4d9f5-6cbe-4510-9255-85a2f8c3967d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Biller'])[1]/following::div[6]</value>
+      <webElementGuid>87818549-22d9-4e0c-8b9c-9e9473726e8f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Please stand by'])[1]/following::div[18]</value>
+      <webElementGuid>ef232805-2f29-4a84-93e3-eaa1d5fd1550</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Jardin Caribe Flowershop'])[1]/preceding::div[1]</value>
+      <webElementGuid>608960a8-038c-4917-9f52-a1b73b966ac0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Charles Grill'])[1]/preceding::div[4]</value>
+      <webElementGuid>34c86482-67e6-4ef0-a06f-db623411753e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Soca']/parent::*</value>
+      <webElementGuid>adfb7711-60da-4137-82b1-cabd2c6c5445</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[8]/div/div/div/a/div/div</value>
+      <webElementGuid>646f0225-68ce-4d5c-ac4b-a510ce224262</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Soca' or . = 'Soca')]</value>
+      <webElementGuid>875f6245-139e-42ad-8a14-593ff757663b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

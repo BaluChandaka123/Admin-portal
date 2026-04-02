@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Soca_1</name>
+   <tag></tag>
+   <elementGuidId>9a12cfdc-14d9-4921-ad99-c93ac9301fd7</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.v-input.v-text-field.v-text-field--enclosed.v-text-field--outline.v-select.v-select--is-menu-active.v-input--is-label-active.v-input--is-dirty.v-input--is-focused.theme--light.primary--text > div.v-input__control > div.v-input__slot > div.v-select__slot > div.v-select__selections</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//form[@id='banner_form']/div[2]/div[2]/div/div/div/div[2]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>e4aa00d0-d921-4d68-b265-ca589178e58f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-select__selections</value>
+      <webElementGuid>e35ecf5f-66a5-40a8-8251-369c44156956</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Soca</value>
+      <webElementGuid>db66e02c-3bb5-4f6e-b399-70b404151c2f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;layout row&quot;]/div[@class=&quot;flex xs12&quot;]/div[@class=&quot;v-card v-sheet theme--light&quot;]/div[@class=&quot;v-stepper v-stepper--is-booted theme--light&quot;]/div[@class=&quot;v-stepper__items&quot;]/div[@class=&quot;v-stepper__content&quot;]/div[@class=&quot;v-stepper__wrapper&quot;]/div[@class=&quot;layout row&quot;]/div[@class=&quot;flex xs12 md5&quot;]/div[@class=&quot;v-card v-sheet theme--light&quot;]/form[@id=&quot;banner_form&quot;]/div[2]/div[@class=&quot;v-input v-text-field v-text-field--enclosed v-text-field--outline v-select v-select--is-menu-active v-input--is-label-active v-input--is-dirty v-input--is-focused theme--light primary--text&quot;]/div[@class=&quot;v-input__control&quot;]/div[@class=&quot;v-input__slot&quot;]/div[@class=&quot;v-select__slot&quot;]/div[@class=&quot;v-select__selections&quot;]</value>
+      <webElementGuid>8e0fc9d5-8954-413e-bbb8-c99809a0d8cf</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='banner_form']/div[2]/div[2]/div/div/div/div</value>
+      <webElementGuid>aa68759e-e64f-40b0-a5e6-fe0aa96c2179</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Bill Payment'])[2]/following::div[11]</value>
+      <webElementGuid>e4b5c746-cf88-4364-966a-43594c650c71</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Generate Deeplink'])[1]/following::div[28]</value>
+      <webElementGuid>4e9c7481-e384-46d1-a09c-76327c6cbfd6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='PREVIOUS'])[1]/preceding::div[20]</value>
+      <webElementGuid>56a4a28d-b6f1-4966-86b2-7db7b0b84a12</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//form/div[2]/div[2]/div/div/div/div</value>
+      <webElementGuid>32aa3f33-d6f7-4a37-80ee-7d327791593a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Soca' or . = 'Soca')]</value>
+      <webElementGuid>bd918ddb-89ca-44c7-b9a8-ac67110d1140</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

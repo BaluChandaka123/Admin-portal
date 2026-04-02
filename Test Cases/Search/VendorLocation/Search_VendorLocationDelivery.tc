@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Search_VendorLocationDelivery</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4efee707-4d29-4c2b-b8ab-723610f57aa7</testCaseGuid>
+</TestCaseEntity>

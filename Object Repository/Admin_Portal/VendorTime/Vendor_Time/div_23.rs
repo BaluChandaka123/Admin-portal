@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_23</name>
+   <tag></tag>
+   <elementGuidId>6cb727d6-58c7-4ccf-a49b-89e2e279a9e0</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.v-menu__content.theme--light.menuable__content__active > div.v-picker.v-card.v-picker--time.theme--light > div.v-picker__title.primary.lighten-1 > div.v-time-picker-title > div.v-time-picker-title__time > div.v-picker__title__btn</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[(text() = '23')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>0e046a8e-ddbd-4a2d-9182-533c013f8ee4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-picker__title__btn</value>
+      <webElementGuid>e3fb219f-c085-4261-8a18-c5b740852aa0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>23</value>
+      <webElementGuid>c90c6ec5-5548-44c1-9df5-91798c53893b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;v-menu__content theme--light menuable__content__active&quot;]/div[@class=&quot;v-picker v-card v-picker--time theme--light&quot;]/div[@class=&quot;v-picker__title primary lighten-1&quot;]/div[@class=&quot;v-time-picker-title&quot;]/div[@class=&quot;v-time-picker-title__time&quot;]/div[@class=&quot;v-picker__title__btn&quot;]</value>
+      <webElementGuid>510a8462-b0ff-40ad-813c-491bef796d52</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pay-aw']/div[13]/div/div/div/div/div</value>
+      <webElementGuid>31e17b2e-ea81-42fb-b695-47f74a57c305</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)=':'])[12]/following::div[12]</value>
+      <webElementGuid>b280527f-60c1-485e-8f96-bc9fec0c39ea</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)=':'])[11]/following::div[24]</value>
+      <webElementGuid>46d3d3ea-3c64-49c3-ad39-f580bf461fe1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)=':'])[13]/preceding::div[1]</value>
+      <webElementGuid>c138ff78-e1c4-45ad-9540-6ecc9ac944d4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)=':'])[14]/preceding::div[8]</value>
+      <webElementGuid>2b643d32-ef0c-479d-9e76-576b0b5ac6b5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[13]/div/div/div/div/div</value>
+      <webElementGuid>3fe20fcd-df0b-4ebd-a56f-bba89df02e67</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = '23' or . = '23')]</value>
+      <webElementGuid>7771cd04-af2e-4164-8d4a-e1dcdd5d2dff</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

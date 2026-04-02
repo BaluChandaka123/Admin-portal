@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_chevron_right</name>
+   <tag></tag>
+   <elementGuidId>adb3deb3-35bb-4c9d-8fc8-d1435c127b29</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='pay-aw']/div[12]/main/div/div/div[2]/div/div/div[3]/div/div/div[2]/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;chevron_right&quot;i >> nth=1</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>6a80f2ad-4b44-434d-8263-ea1812e744c4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>a57f2ea7-62b9-4cd1-87c1-c9d3f160c7b8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-icon v-icon--link material-icons theme--light</value>
+      <webElementGuid>d10c7c6b-2347-414d-819f-8eb74bb949dc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>chevron_right</value>
+      <webElementGuid>37b4a041-9218-4158-aab7-7062821b9af4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;layout row&quot;]/div[@class=&quot;flex xs12 md6&quot;]/div[@class=&quot;v-card v-sheet theme--light&quot;]/div[@class=&quot;v-list theme--light&quot;]/div[1]/div[@class=&quot;v-list__tile theme--light&quot;]/div[@class=&quot;v-list__tile__action&quot;]/i[@class=&quot;v-icon v-icon--link material-icons theme--light&quot;]</value>
+      <webElementGuid>f7c75359-5aba-47cc-9845-048d33f1cf48</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pay-aw']/div[12]/main/div/div/div[2]/div/div/div[3]/div/div/div[2]/i</value>
+      <webElementGuid>a2d19b59-2de7-4ee6-bb20-2ee0849363c9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Change Language'])[1]/following::i[1]</value>
+      <webElementGuid>10d1e643-0d92-46f6-a95a-d096774600e8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Change Password'])[2]/following::i[3]</value>
+      <webElementGuid>d470cde0-408a-46b9-bb1a-bbe84ac19175</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div/div[2]/i</value>
+      <webElementGuid>80978aa3-dbeb-489b-9a29-9ffdb9a78222</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//i[(text() = 'chevron_right' or . = 'chevron_right')]</value>
+      <webElementGuid>50d0da9f-3b04-42a9-bec7-354e5570d912</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

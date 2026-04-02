@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>BroadCast_MessagePersonal</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>601d00be-2eb9-4b05-ac3f-28a8aba2b187</testCaseGuid>
+</TestCaseEntity>

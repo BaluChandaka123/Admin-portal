@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>In search option checking parent vendor 2975</description>
+   <name>Search_ParentVendor</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>16ce602e-6014-45e2-bef9-3d65bc7f85e0</testCaseGuid>
+</TestCaseEntity>

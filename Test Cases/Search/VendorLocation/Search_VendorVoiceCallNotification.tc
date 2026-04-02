@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Search_VendorVoiceCallNotification</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3c8128ec-2866-4f4e-bbb7-26957616bdf7</testCaseGuid>
+</TestCaseEntity>

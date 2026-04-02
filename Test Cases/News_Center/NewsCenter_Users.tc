@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>NewsCenter_Users</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a29d6c6b-71e3-498e-b3ce-b794cf9f30e5</testCaseGuid>
+</TestCaseEntity>

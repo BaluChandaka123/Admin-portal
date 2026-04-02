@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_MARKET PLACE</name>
+   <tag></tag>
+   <elementGuidId>86c7266c-99d1-4752-8376-816a23a3810e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='pay-aw']/div[7]/main/div/div/div[2]/div/div/div/div[8]/a</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>4a22ce6b-7dc8-49c1-a728-ae1f711c654d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/search/vendor/outlets/catalogue?queryString=29750</value>
+      <webElementGuid>b011f063-bf5f-4d9e-b928-eb834d6d068c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-tabs__item</value>
+      <webElementGuid>14107f10-541c-4630-80c6-37b50f0551a8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-previous-position</name>
+      <type>Main</type>
+      <value>static</value>
+      <webElementGuid>363efdfc-1783-419a-81f0-6d8bc9684fa5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> MARKET PLACE</value>
+      <webElementGuid>991c8d66-848c-47be-b5a0-5c19eddb740d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;v-tabs&quot;]/div[@class=&quot;v-tabs__bar theme--light white&quot;]/div[@class=&quot;v-tabs__wrapper&quot;]/div[@class=&quot;v-tabs__container v-tabs__container--grow&quot;]/div[@class=&quot;v-tabs__div&quot;]/a[@class=&quot;v-tabs__item&quot;]</value>
+      <webElementGuid>aa067561-8286-4bc3-86ec-ff3b8bc457e9</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pay-aw']/div[7]/main/div/div/div[2]/div/div/div/div[8]/a</value>
+      <webElementGuid>9d3a1424-46ef-4834-9cf0-4c03bb456274</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>//a[contains(text(),'MARKET PLACE')]</value>
+      <webElementGuid>c8668acc-220d-425a-be3f-52b958555466</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='HOLIDAYS'])[1]/following::a[1]</value>
+      <webElementGuid>7ebd1e87-0c25-4298-9496-f54e9e0f8737</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='EMPLOYEES'])[1]/following::a[2]</value>
+      <webElementGuid>18c05e99-9bce-4686-a9ab-e7b2f6dd5340</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='TIME'])[1]/preceding::a[1]</value>
+      <webElementGuid>cff811ff-c50d-4293-9fcb-cce3fde516b9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Voice Call Notification'])[1]/preceding::a[2]</value>
+      <webElementGuid>d491862b-c4ba-4f7f-bf81-e007afbc873f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='MARKET PLACE']/parent::*</value>
+      <webElementGuid>cc0d81f7-823b-4cf9-ac45-4aa0d3074cae</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, '/search/vendor/outlets/catalogue?queryString=29750')]</value>
+      <webElementGuid>0f939d19-c61f-4da6-8c1e-76341d879447</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/div[8]/a</value>
+      <webElementGuid>6f49c278-1621-4a37-a329-81c864a348cc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/search/vendor/outlets/catalogue?queryString=29750' and (text() = ' MARKET PLACE' or . = ' MARKET PLACE')]</value>
+      <webElementGuid>c2342368-ab21-487b-a6e4-a9458261a4b9</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

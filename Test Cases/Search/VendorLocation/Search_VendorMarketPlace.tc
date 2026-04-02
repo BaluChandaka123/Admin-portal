@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Search_VendorMarketPlace</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a41752a6-81f9-4c0f-9e1f-98681fb0615c</testCaseGuid>
+</TestCaseEntity>

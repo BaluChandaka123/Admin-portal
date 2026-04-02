@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Check the vendor location details in search option</description>
+   <name>Search_VendorLocationUptoContacts</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f54f6711-6587-4aae-aa08-deaae40f61b0</testCaseGuid>
+</TestCaseEntity>
