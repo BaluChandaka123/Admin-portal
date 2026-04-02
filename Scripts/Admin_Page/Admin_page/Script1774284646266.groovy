@@ -30,4 +30,3 @@ WebUI.setEncryptedText(findTestObject('Admin_Portal/input_Password_password'), '
 WebUI.verifyElementText(findTestObject('Admin_Portal/div_SUBMIT'), 'SUBMIT')
 
 WebUI.click(findTestObject('Admin_Portal/div_SUBMIT'))
-
