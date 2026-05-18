@@ -6,12 +6,12 @@
    <elementGuidId>0cfdebb4-80ef-41cd-852e-153b79d80322</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//div[@id='pay-aw']/div[8]/main/div/div/div[3]/div[2]/div/table/tbody/tr/td/div/div/div/div/div</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>div.v-input--selection-controls__ripple.primary--text</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='pay-aw']/div[8]/main/div/div/div[3]/div[2]/div/table/tbody/tr/td/div/div/div/div/div</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>c53a5869-7d0c-430f-af42-eab21f5b30f6</webElementGuid>
+      <webElementGuid>59d2d5f2-e121-4e25-8041-d5edf674df0f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +37,7 @@
       <name>class</name>
       <type>Main</type>
       <value>v-input--selection-controls__ripple primary--text</value>
-      <webElementGuid>035da3a4-5024-4602-beef-680bbfec99b9</webElementGuid>
+      <webElementGuid>b547c912-5ad1-4e2f-9270-47489ba8a398</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -45,7 +45,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;v-card v-sheet theme--light white&quot;]/div[2]/div[@class=&quot;v-table__overflow&quot;]/table[@class=&quot;v-datatable v-table theme--light&quot;]/tbody[1]/tr[1]/td[@class=&quot;text-xs-right&quot;]/div[@class=&quot;v-input mt-3 v-input--selection-controls v-input--switch v-input--is-label-active v-input--is-dirty theme--light&quot;]/div[@class=&quot;v-input__control&quot;]/div[@class=&quot;v-input__slot&quot;]/div[@class=&quot;v-input--selection-controls__input&quot;]/div[@class=&quot;v-input--selection-controls__ripple primary--text&quot;]</value>
-      <webElementGuid>dc7c61dc-ab2b-4875-8f65-91266466064d</webElementGuid>
+      <webElementGuid>3a94b0b9-a927-4372-9ddf-712081e1f57d</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -53,7 +53,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='pay-aw']/div[8]/main/div/div/div[3]/div[2]/div/table/tbody/tr/td/div/div/div/div/div</value>
-      <webElementGuid>02bb3df5-67bf-403d-9e67-52810ba06d2e</webElementGuid>
+      <webElementGuid>30b4312f-986d-4e99-89f7-5eef26cef2a6</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -61,7 +61,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Action'])[1]/following::div[5]</value>
-      <webElementGuid>40973ae7-38ac-465c-ba72-b08ffab34b16</webElementGuid>
+      <webElementGuid>c8fa8f3b-6ba6-453e-b7da-6b551c2111fc</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Partner Vendor'])[1]/preceding::div[5]</value>
-      <webElementGuid>e2cdd6d6-7adc-409f-bf1d-981a595918a9</webElementGuid>
+      <webElementGuid>0548e6e8-aea9-44fc-8fd5-ddfbc25312fc</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,6 +77,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//td/div/div/div/div/div</value>
-      <webElementGuid>a23ecbc4-e05a-494a-8544-e2d416395bc1</webElementGuid>
+      <webElementGuid>e6578067-1c93-4ca5-b6d2-e321833e1651</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>
