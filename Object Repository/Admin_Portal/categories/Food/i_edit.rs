@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_edit</name>
+   <tag></tag>
+   <elementGuidId>45f47438-a06e-40da-82ab-e7e546937ca8</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>a.v-btn.v-btn--floating.v-btn--outline.v-btn--depressed.v-btn--small.theme--light.primary--text > div.v-btn__content > i.v-icon.material-icons.theme--dark</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//i[(text() = 'edit' or . = 'edit')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>236978b3-b3e2-4c66-8a65-1b4788a5738d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>96923fba-9b1e-4838-aadd-5a5df142cb94</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-icon material-icons theme--dark</value>
+      <webElementGuid>1213ba4c-982c-4722-bd98-40655f97d20c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>edit</value>
+      <webElementGuid>55debd29-c021-465b-b81c-75eaf820c80c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;v-card v-sheet theme--light&quot;]/div[3]/div[@class=&quot;v-table__overflow&quot;]/table[@class=&quot;v-datatable v-table theme--light&quot;]/tbody[1]/tr[1]/td[@class=&quot;text-xs-center&quot;]/a[@class=&quot;v-btn v-btn--floating v-btn--outline v-btn--depressed v-btn--small theme--light primary--text&quot;]/div[@class=&quot;v-btn__content&quot;]/i[@class=&quot;v-icon material-icons theme--dark&quot;]</value>
+      <webElementGuid>029ee9b1-0742-45c5-889d-3d57491cd4ec</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pay-aw']/div[76]/main/div/div/div[2]/div[3]/div/table/tbody/tr/td[4]/a/div/i</value>
+      <webElementGuid>d66f86f5-0826-4597-ae24-ac807f0ff4b1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='School Cafe'])[1]/following::i[1]</value>
+      <webElementGuid>af2f4a96-949d-444e-acc2-1a47b2b6580b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Action'])[1]/following::i[1]</value>
+      <webElementGuid>bee74738-4995-4f2a-af7c-bcf93f5afd8f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Especial test Food'])[1]/preceding::i[1]</value>
+      <webElementGuid>aa3eb7ea-143b-49d9-a279-9cfdd9ee0bf7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Test'])[1]/preceding::i[2]</value>
+      <webElementGuid>ee363fdc-0cf0-41fb-a82a-8aa8e608a662</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='edit']/parent::*</value>
+      <webElementGuid>0c84abe0-6a98-49fb-964f-05e9aec4c312</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[4]/a/div/i</value>
+      <webElementGuid>144556ff-471c-4a21-946c-dbc3b867e585</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//i[(text() = 'edit' or . = 'edit')]</value>
+      <webElementGuid>2185c66f-86da-4e51-a380-61af83b8d2cb</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

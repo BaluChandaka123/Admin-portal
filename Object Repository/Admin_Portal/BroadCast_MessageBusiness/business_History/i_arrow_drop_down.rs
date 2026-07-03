@@ -6,12 +6,12 @@
    <elementGuidId>82925f52-497f-4819-b81f-40a17a6a7195</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>div.v-input__icon.v-input__icon--append > i.v-icon.material-icons.theme--light.primary--text</value>
+         <key>XPATH</key>
+         <value>//i[(text() = 'arrow_drop_down' or . = 'arrow_drop_down')]</value>
       </entry>
       <entry>
-         <key>XPATH</key>
-         <value>//div[@id='pay-aw']/div[13]/main/div/div/div[2]/div/div/div[2]/div[2]/div/div/div/div/div/div/div[2]/div/i</value>
+         <key>CSS</key>
+         <value>div.v-input__icon.v-input__icon--append > i.v-icon.material-icons.theme--light.primary--text</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>i</value>
-      <webElementGuid>ddd613cd-15a6-4ef6-bd16-329fa88601d1</webElementGuid>
+      <webElementGuid>8a6a69af-5659-449b-b6fc-c1157765cc27</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>aria-hidden</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>ea005122-8a62-449b-9adc-feea1979ef0e</webElementGuid>
+      <webElementGuid>b823d4af-8e20-49f8-9f4f-faf23b8807b1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +39,7 @@
       <name>class</name>
       <type>Main</type>
       <value>v-icon material-icons theme--light primary--text</value>
-      <webElementGuid>e26fb573-c06d-456d-9601-8e3fa9eb549a</webElementGuid>
+      <webElementGuid>35e11510-2177-4552-ac89-05adee6cfc73</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>text</name>
       <type>Main</type>
       <value>arrow_drop_down</value>
-      <webElementGuid>8bba19ad-fbea-477c-ac66-8a307b7a042e</webElementGuid>
+      <webElementGuid>08b3f30e-1bee-4f94-a4c1-72a456d518b2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +55,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;layout row&quot;]/div[@class=&quot;flex xs12&quot;]/div[@class=&quot;v-card v-sheet theme--light&quot;]/div[2]/div[@class=&quot;v-datatable v-table theme--light&quot;]/div[@class=&quot;v-datatable__actions&quot;]/div[@class=&quot;v-datatable__actions__select&quot;]/div[@class=&quot;v-input v-text-field v-select v-input--hide-details v-input--is-label-active v-input--is-dirty v-input--is-focused theme--light primary--text&quot;]/div[@class=&quot;v-input__control&quot;]/div[@class=&quot;v-input__slot&quot;]/div[@class=&quot;v-select__slot&quot;]/div[@class=&quot;v-input__append-inner&quot;]/div[@class=&quot;v-input__icon v-input__icon--append&quot;]/i[@class=&quot;v-icon material-icons theme--light primary--text&quot;]</value>
-      <webElementGuid>33b8053a-9a52-4727-abfe-7514a9d49853</webElementGuid>
+      <webElementGuid>a2082ce9-2cb3-4754-b67a-220ce2437162</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -63,7 +63,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='pay-aw']/div[13]/main/div/div/div[2]/div/div/div[2]/div[2]/div/div/div/div/div/div/div[2]/div/i</value>
-      <webElementGuid>75f861f6-a0ad-4b8c-9fe5-85e0285014ea</webElementGuid>
+      <webElementGuid>30870af5-11f7-4d23-a375-208022168a90</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Broadcast Message Userlist'])[1]/preceding::i[3]</value>
-      <webElementGuid>419f0431-fd09-4041-b318-d7ca5fa5e484</webElementGuid>
+      <webElementGuid>80bb0f5e-236a-4d34-8dec-fd1bab86df49</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/div/div/div/div/div/div/div[2]/div/i</value>
-      <webElementGuid>8ca6614d-b7d0-4e13-80cc-36f05ab31ecd</webElementGuid>
+      <webElementGuid>c4fd1f30-0454-4947-9295-09a816015c81</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,6 +87,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//i[(text() = 'arrow_drop_down' or . = 'arrow_drop_down')]</value>
-      <webElementGuid>e6e70aeb-14c5-4638-8456-714d94e160fd</webElementGuid>
+      <webElementGuid>3755c47b-7f86-4341-8aba-9d97e3afbe8c</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

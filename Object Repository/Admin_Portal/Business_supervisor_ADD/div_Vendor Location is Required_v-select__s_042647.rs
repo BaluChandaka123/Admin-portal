@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Vendor Location is Required_v-select__s_042647</name>
+   <tag></tag>
+   <elementGuidId>236c70ff-8bbf-40db-8791-8c46db39c898</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='pay-aw']/div[7]/main/div/div/div[2]/div/div/form/div/div/div/div/div[2]/div/div/div/div/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.v-select__selections</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>29b08bcf-cee9-4d82-acb5-825aec4f48d1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-select__selections</value>
+      <webElementGuid>1e89305d-ad85-4c6d-8df8-acf1eec2f7c9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;layout&quot;]/div[@class=&quot;flex xs12 md11 lg12&quot;]/div[@class=&quot;v-card v-sheet theme--light white&quot;]/form[@class=&quot;v-form&quot;]/div[@class=&quot;v-card v-sheet theme--light&quot;]/div[@class=&quot;layout&quot;]/div[@class=&quot;flex&quot;]/div[@class=&quot;v-card__title v-card__title--primary&quot;]/div[@class=&quot;flex xs12 md12 lg5&quot;]/div[@class=&quot;v-input v-text-field v-text-field--enclosed v-text-field--outline v-select v-select--is-menu-active v-input--is-focused theme--light primary--text&quot;]/div[@class=&quot;v-input__control&quot;]/div[@class=&quot;v-input__slot&quot;]/div[@class=&quot;v-select__slot&quot;]/div[@class=&quot;v-select__selections&quot;]</value>
+      <webElementGuid>ad202245-7f46-48c8-a79a-61824cf9da89</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pay-aw']/div[7]/main/div/div/div[2]/div/div/form/div/div/div/div/div[2]/div/div/div/div/div</value>
+      <webElementGuid>40eab170-2749-4521-9fe8-5a8943d2b43f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Vendor Location is Required'])[1]/following::div[6]</value>
+      <webElementGuid>5431b189-7601-4867-8f78-3a7f017e0f5a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Business Supervisor Add'])[3]/following::div[19]</value>
+      <webElementGuid>c9de092e-0234-457a-a502-75eede662bfe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Pin is required'])[1]/preceding::div[11]</value>
+      <webElementGuid>08ea9c45-1c2a-44f2-87f4-d0992955a02e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Add New Employee'])[1]/preceding::div[37]</value>
+      <webElementGuid>15ed7a72-7927-4710-9e3b-d0983e6e5d66</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/div/div[2]/div/div/div/div/div</value>
+      <webElementGuid>5eef336a-0ed3-49c7-89e7-fc339851976d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

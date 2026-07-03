@@ -6,12 +6,12 @@
    <elementGuidId>e6ec8a45-8d71-418f-bed1-a5bf95ee6c4f</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>button.v-btn.v-btn--small.theme--light.primary > div.v-btn__content</value>
+         <key>XPATH</key>
+         <value>//div[(text() = 'Close' or . = 'Close')]</value>
       </entry>
       <entry>
-         <key>XPATH</key>
-         <value>//div[@id='pay-aw']/div[23]/div/div/div[5]/button[2]/div</value>
+         <key>CSS</key>
+         <value>button.v-btn.v-btn--small.theme--light.primary > div.v-btn__content</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>1ac77905-5cd2-430d-902e-b83e6eb44775</webElementGuid>
+      <webElementGuid>4b99e6f1-7198-478a-b2b1-5e9fbdb0ec4f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>v-btn__content</value>
-      <webElementGuid>71ae63b4-8d8f-445a-9958-41d18616907d</webElementGuid>
+      <webElementGuid>1b604907-9b9f-4db0-98cd-dbae46ca0d10</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Close</value>
-      <webElementGuid>6248461f-f2a3-45ba-ad9d-eb93c1e437c4</webElementGuid>
+      <webElementGuid>82ab4201-55c8-4f8b-8246-086f5538b060</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +47,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;pay-aw&quot;)/div[@class=&quot;v-dialog__content v-dialog__content--active&quot;]/div[@class=&quot;v-dialog v-dialog--active v-dialog--persistent&quot;]/div[@class=&quot;text-xs-center v-card v-sheet theme--light&quot;]/div[@class=&quot;v-card__actions&quot;]/button[@class=&quot;v-btn v-btn--small theme--light primary&quot;]/div[@class=&quot;v-btn__content&quot;]</value>
-      <webElementGuid>6a217f00-c031-4312-8d9e-9e60bfcc2b4e</webElementGuid>
+      <webElementGuid>eebad840-f09b-4370-ad31-7b71e8f3c2bb</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -55,7 +55,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='pay-aw']/div[23]/div/div/div[5]/button[2]/div</value>
-      <webElementGuid>c5f53232-85f5-48f4-8c2a-ed297efb8eb7</webElementGuid>
+      <webElementGuid>a3aa0bfe-90b2-48d0-80b6-6e3fae189920</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -63,7 +63,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Download Users List'])[1]/following::div[2]</value>
-      <webElementGuid>7f807444-0ced-41ae-ba9b-63e77c0dbe7d</webElementGuid>
+      <webElementGuid>18392e04-616f-4e72-a493-9b6f01ea80a0</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Content:'])[1]/following::div[4]</value>
-      <webElementGuid>9f078553-8a24-4228-a518-f0bc4116402d</webElementGuid>
+      <webElementGuid>eccc2ac0-9f56-4b9e-a80d-5c482fc49eb9</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='okay'])[1]/preceding::div[3]</value>
-      <webElementGuid>05e75324-5686-465c-97e6-8fc88edf545e</webElementGuid>
+      <webElementGuid>5f40d250-f0e7-4f9b-8920-2f376a2850c0</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='okay'])[2]/preceding::div[15]</value>
-      <webElementGuid>38fbffe5-0c90-4020-8c04-873f2167a43e</webElementGuid>
+      <webElementGuid>8c9d9c56-8229-4b60-a195-b39fd4ac6e2a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Close']/parent::*</value>
-      <webElementGuid>790e809b-5794-45f3-9dc8-c720c196b88c</webElementGuid>
+      <webElementGuid>8c9ce0a9-8506-4fd0-873b-460789bcd53d</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +103,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//button[2]/div</value>
-      <webElementGuid>40c2a1df-d586-41fa-a039-a141ad2ab443</webElementGuid>
+      <webElementGuid>aad40489-cf9c-4ada-9519-7c0391ed7e16</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,6 +111,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//div[(text() = 'Close' or . = 'Close')]</value>
-      <webElementGuid>5123e024-ccab-4d5f-b04f-c9b02dd8c89b</webElementGuid>
+      <webElementGuid>beee7b5d-7d23-4ad2-9357-4c9398b81780</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

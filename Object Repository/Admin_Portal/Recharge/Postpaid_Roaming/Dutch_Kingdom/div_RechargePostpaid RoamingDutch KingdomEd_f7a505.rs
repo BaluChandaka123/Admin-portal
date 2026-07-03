@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_RechargePostpaid RoamingDutch KingdomEd_f7a505</name>
+   <tag></tag>
+   <elementGuidId>4d13d221-d8e0-4284-bab0-d81406bb138a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.container.fluid</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='pay-aw']/div[6]/main/div/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>76cd7e7b-7a5c-429b-a654-a82c0a9a6ae2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>container fluid</value>
+      <webElementGuid>87f8471b-53b1-456e-86f7-3b93e48dc71f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Recharge>Postpaid Roaming>Dutch Kingdom>Edit Dutch Kingdom Roaming    Edit Dutch Kingdom Roaming  Amount Category Name Data Package Name Validity Description   Submit </value>
+      <webElementGuid>83dca891-64c7-4ceb-aad0-46209bbc6eaa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]</value>
+      <webElementGuid>6bf67e10-be7b-48ea-bf0e-609342ed82cd</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pay-aw']/div[6]/main/div/div</value>
+      <webElementGuid>c537f44b-0b2b-4d79-afaa-0e2ed37d0c83</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='brijeshadmin diksha'])[1]/following::div[3]</value>
+      <webElementGuid>aa3f7d4c-14f8-4f7f-b478-2f09df04ca4b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Business Supervisor Add'])[1]/following::div[10]</value>
+      <webElementGuid>21c53830-f410-482a-aa09-6f3fc8cfc2f7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//main/div/div</value>
+      <webElementGuid>48dea1ce-51e9-414c-aa89-c815bb632005</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = ' Recharge>Postpaid Roaming>Dutch Kingdom>Edit Dutch Kingdom Roaming    Edit Dutch Kingdom Roaming  Amount Category Name Data Package Name Validity Description   Submit ' or . = ' Recharge>Postpaid Roaming>Dutch Kingdom>Edit Dutch Kingdom Roaming    Edit Dutch Kingdom Roaming  Amount Category Name Data Package Name Validity Description   Submit ')]</value>
+      <webElementGuid>42c3182c-8e28-474e-a313-8b89d76bb6ad</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

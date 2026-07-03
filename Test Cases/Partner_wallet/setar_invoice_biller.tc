@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>setar_invoice_biller</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a55a4ecc-48e6-4a7a-bf36-99d55d21ce7e</testCaseGuid>
+</TestCaseEntity>

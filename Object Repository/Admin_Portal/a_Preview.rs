@@ -7,11 +7,10 @@
    <selectorCollection>
       <entry>
          <key>CSS</key>
-         <value></value>
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//div[@id='pay-aw']/div[22]/main/div/div/div[3]/div/div/div/div[3]/a</value>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='Configuration'])[1]/following::a[1]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>27d26831-27e9-45fc-8b16-2d4918202890</webElementGuid>
+      <webElementGuid>805219ce-b7c0-4ebf-b15b-aaeb8b3f633c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -31,7 +30,7 @@
       <name>href</name>
       <type>Main</type>
       <value>/search/vendor/outlets/catalogue/preview?queryString=29750</value>
-      <webElementGuid>938b9d12-e784-4991-a7b7-587c262d52d3</webElementGuid>
+      <webElementGuid>c8ed4b28-064b-4422-a807-e895356e809f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +38,7 @@
       <name>class</name>
       <type>Main</type>
       <value>v-tabs__item</value>
-      <webElementGuid>458115c9-7f20-4a5d-8eed-153b252a05a0</webElementGuid>
+      <webElementGuid>b34f2fe2-2d77-48ac-b99c-6d68384fcdb4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +46,7 @@
       <name>data-previous-position</name>
       <type>Main</type>
       <value>static</value>
-      <webElementGuid>da7843fc-d29d-47d5-9e92-71dc12c5006d</webElementGuid>
+      <webElementGuid>396d0573-d9ec-4c62-91d4-1381d1b73cf4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -56,7 +55,7 @@
       <type>Main</type>
       <value>
                             Preview</value>
-      <webElementGuid>1b02a7e8-fc84-4349-af05-4e5310e1fc9a</webElementGuid>
+      <webElementGuid>82e8e155-4e23-4a5d-899e-2822ce1c286f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -64,7 +63,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;v-tabs&quot;]/div[@class=&quot;v-tabs__bar theme--light white&quot;]/div[@class=&quot;v-tabs__wrapper&quot;]/div[@class=&quot;v-tabs__container v-tabs__container--grow&quot;]/div[@class=&quot;v-tabs__div&quot;]/a[@class=&quot;v-tabs__item&quot;]</value>
-      <webElementGuid>6c2bed4e-a7ff-4f2d-ac0b-4892c3e9e67e</webElementGuid>
+      <webElementGuid>2bc98943-1583-4f32-ac33-365e2f687fae</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -72,7 +71,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='pay-aw']/div[22]/main/div/div/div[3]/div/div/div/div[3]/a</value>
-      <webElementGuid>157f350c-9e99-4509-b7c8-9eb6533a44f9</webElementGuid>
+      <webElementGuid>b82824c0-41e6-4fbb-8729-9aa1fedbd372</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -80,7 +79,7 @@
       <name>xpath:link</name>
       <type>Main</type>
       <value>//a[contains(text(),'Preview')]</value>
-      <webElementGuid>55a3efaf-420b-4995-a392-03c0b6ba3f20</webElementGuid>
+      <webElementGuid>9c630eba-ae4c-4c06-91ae-f7343aa3b6d1</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -88,7 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Configuration'])[1]/following::a[1]</value>
-      <webElementGuid>04e2e57d-9032-41b3-b06b-2987291f0eb8</webElementGuid>
+      <webElementGuid>b1beb148-7051-4ad2-96b3-6f837f068161</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -96,7 +95,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Voice Call Notification'])[1]/following::a[2]</value>
-      <webElementGuid>5380553b-fc02-4214-a1cd-dce226952f95</webElementGuid>
+      <webElementGuid>758575ff-8497-45d4-acb5-372509c7e1b1</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -104,7 +103,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Preview']/parent::*</value>
-      <webElementGuid>4e706d6d-c37c-4418-ae15-4fdc6142d66c</webElementGuid>
+      <webElementGuid>d7e44ece-95ac-4b7e-84f0-2b6fbbdc6734</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -112,7 +111,7 @@
       <name>xpath:href</name>
       <type>Main</type>
       <value>//a[contains(@href, '/search/vendor/outlets/catalogue/preview?queryString=29750')]</value>
-      <webElementGuid>e7acf1e1-65c1-4e86-bec3-9f66ed3ef502</webElementGuid>
+      <webElementGuid>a8b31983-b3bb-48d4-a916-86a3634d5a7b</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -120,7 +119,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[3]/div/div/div/div[3]/a</value>
-      <webElementGuid>2c1c9c11-6eed-4d25-a294-9cbc140b40a7</webElementGuid>
+      <webElementGuid>3571992a-1ff2-42a6-94f2-72e7393c543d</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -130,6 +129,6 @@
       <value>//a[@href = '/search/vendor/outlets/catalogue/preview?queryString=29750' and (text() = '
                             Preview' or . = '
                             Preview')]</value>
-      <webElementGuid>4ed0c949-7fd9-4801-a031-a2ce444bdd2a</webElementGuid>
+      <webElementGuid>b42144bb-1bd7-4e28-8ccf-1645b735e553</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

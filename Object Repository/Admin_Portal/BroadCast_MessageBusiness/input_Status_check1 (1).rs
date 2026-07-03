@@ -7,11 +7,10 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>(//input[@value='6990220'])[9]</value>
+         <value>(//input[@class='check1' and @value='6990220'])[2]</value>
       </entry>
       <entry>
          <key>CSS</key>
-         <value></value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>a499b5fe-b125-4291-a65f-3187b4acca3d</webElementGuid>
+      <webElementGuid>6192ca6f-7d3d-4333-9180-b856d57bd8f8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -31,7 +30,7 @@
       <name>type</name>
       <type>Main</type>
       <value>checkbox</value>
-      <webElementGuid>6fc53e72-beaf-4ab6-a42d-8f86b14e3f5a</webElementGuid>
+      <webElementGuid>18876e4e-e10f-4bdb-93f6-b6b6e9167baf</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +38,7 @@
       <name>class</name>
       <type>Main</type>
       <value>check1</value>
-      <webElementGuid>8f061fa5-f79f-4252-a8d1-7dbab59fa43c</webElementGuid>
+      <webElementGuid>b1f6b3ad-319a-4287-baac-ffb6f3e22a83</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +46,7 @@
       <name>value</name>
       <type>Main</type>
       <value>6990220</value>
-      <webElementGuid>849edda7-0a13-4d53-bb41-fc5acb9f6c3e</webElementGuid>
+      <webElementGuid>9372a7f8-f0c5-4595-a1c7-659b4e455441</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +54,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;flex xs12 md12&quot;]/div[@class=&quot;v-card v-sheet theme--light&quot;]/div[@class=&quot;v-card__text pl-4&quot;]/div[@class=&quot;elevation-1&quot;]/div[@class=&quot;v-table__overflow&quot;]/table[@class=&quot;v-datatable v-table v-datatable--select-all theme--light&quot;]/tbody[1]/tr[1]/td[1]/input[@class=&quot;check1&quot;]</value>
-      <webElementGuid>af90a2a5-e92a-4777-9b67-12a90d6690d6</webElementGuid>
+      <webElementGuid>92ce1950-ffdb-46b3-ac8d-a3b77122da6c</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -63,7 +62,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>(//input[@value='6990220'])[9]</value>
-      <webElementGuid>fcb41a3f-7adb-4725-9736-49b8524ffeb4</webElementGuid>
+      <webElementGuid>4fd306c7-a46e-4b08-8df7-889dab91a027</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +70,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='pay-aw']/div[11]/main/div/div/div[2]/div/div[4]/div/div/table/tbody/tr/td/input</value>
-      <webElementGuid>16a74360-a456-4e93-a6bd-426abb543377</webElementGuid>
+      <webElementGuid>d7d1e84a-4947-443f-bd48-9108d8dc76c7</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +78,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[4]/div/div/table/tbody/tr/td/input</value>
-      <webElementGuid>35441908-62d8-4770-a824-5c2ff6267fe6</webElementGuid>
+      <webElementGuid>e219fc0c-4454-4009-b132-316ec37a26f7</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,6 +86,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@type = 'checkbox']</value>
-      <webElementGuid>58775a79-a8df-4551-a1c4-a57e66ba5147</webElementGuid>
+      <webElementGuid>cfeb3667-d203-4317-b634-13398d393a55</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//div[@id='pay-aw']/div[6]/div/div/div[5]/button[2]/div</value>
+         <value>(//button//i[normalize-space(text())='upload'])[2]</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>cac7a676-ede4-4aff-9311-0c03b5bc243d</webElementGuid>
+      <webElementGuid>71bc4dab-38ca-44e4-b35c-914dd628c794</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>v-btn__content</value>
-      <webElementGuid>61878da3-b3f4-407c-aa44-42a4c5e3bed4</webElementGuid>
+      <webElementGuid>f4e1da7d-5e5f-4073-a57c-707130911dce</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -41,7 +41,7 @@
       <value>upload 
                                     Upload Userlist
                                 </value>
-      <webElementGuid>2fbc3717-ab40-421c-b158-cb06aaab1bb0</webElementGuid>
+      <webElementGuid>eb9a71d1-dfa7-44c0-9a35-2847649a4a1b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,7 +49,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;pay-aw&quot;)/div[@class=&quot;v-dialog__content v-dialog__content--active&quot;]/div[@class=&quot;v-dialog v-dialog--active&quot;]/div[@class=&quot;v-card v-sheet theme--light&quot;]/div[@class=&quot;v-card__actions&quot;]/button[@class=&quot;text-none v-btn v-btn--small theme--light primary&quot;]/div[@class=&quot;v-btn__content&quot;]</value>
-      <webElementGuid>67336e58-3c87-4d3a-8443-f254e22b0d50</webElementGuid>
+      <webElementGuid>510f1c8e-055b-4144-9d06-fc5dcb397d41</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -57,7 +57,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='pay-aw']/div[6]/div/div/div[5]/button[2]/div</value>
-      <webElementGuid>8efbf2ec-155a-4be0-81ca-a56a988117ff</webElementGuid>
+      <webElementGuid>84b95178-74da-4896-97de-c77207190978</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -65,7 +65,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Cancel'])[1]/following::div[2]</value>
-      <webElementGuid>9a993b67-68c1-45b4-b274-e42dceebdc24</webElementGuid>
+      <webElementGuid>0f983398-f6aa-44b8-a64e-36ff5885e289</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -73,7 +73,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='NEW MESSAGE'])[1]/preceding::div[3]</value>
-      <webElementGuid>4962d783-f494-4eac-896e-84aa64890091</webElementGuid>
+      <webElementGuid>7ecef8ae-4322-4999-81d6-19bd9fbb3ee6</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -81,7 +81,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Selected User'])[1]/preceding::div[21]</value>
-      <webElementGuid>91a9af5e-b8df-48cd-84f9-6d5f63072004</webElementGuid>
+      <webElementGuid>6076b070-738f-4db1-8316-704ec59a2bcc</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -89,7 +89,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Upload Userlist']/parent::*</value>
-      <webElementGuid>e4446dfb-cc4b-4651-b7fc-f0f6e768b585</webElementGuid>
+      <webElementGuid>17f8f300-0a6c-4083-90b7-a261f223e5d0</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -97,7 +97,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//button[2]/div</value>
-      <webElementGuid>5f6b7b98-c11f-4797-a41a-8113cb9285c5</webElementGuid>
+      <webElementGuid>8e9d29e9-6f42-40c5-80d3-4f1c8eb0278b</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -109,6 +109,6 @@
                                 ' or . = 'upload 
                                     Upload Userlist
                                 ')]</value>
-      <webElementGuid>f9ee6a90-6631-431f-b891-0b6e22ea3cb9</webElementGuid>
+      <webElementGuid>28ad202c-d4f0-46ca-9442-530907634203</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

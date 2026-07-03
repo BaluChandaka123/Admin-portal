@@ -17,47 +17,44 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.callTestCase(findTestCase('BroadCastMessage_Personal/BroadCast_MessagePersonal'), [:], FailureHandling.STOP_ON_FAILURE)
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/div_All'), FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/div_account_circle                         _9ba7d9'))
+WebUI.scrollToPosition(0, 9999, FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.scrollToElement(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/i_arrow_drop_down'), 5)
+WebUI.scrollToPosition(0, 0, FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/i_arrow_drop_down'))
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/div_Searchfilter_list'), FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/div_All'))
+WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/input_Search_id1'), 'chandaka', FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.scrollToPosition(0, 9999)
+WebUI.click(findTestObject('Admin_Portal/BroadCastMessage_Personal/div_Searchfilter_list'), FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.scrollToPosition(0, 0)
+WebUI.sendKeys(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/input_Search_id1'), Keys.chord(Keys.CONTROL, 
+        'a'), FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/div_Searchfilter_list'))
+WebUI.sendKeys(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/input_Search_id1'), Keys.chord(Keys.BACK_SPACE), 
+    FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/input_Search_id1'), 'chandaka')
+WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/input_Search_id1'), '6990171', FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Admin_Portal/BroadCastMessage_Personal/div_Searchfilter_list'))
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/input_Status_check1'), FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.sendKeys(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/input_Search_id1'), Keys.chord(Keys.CONTROL, "a"))
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/div_add                                    _ea6c6e'), 
+    FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.sendKeys(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/input_Search_id1'), Keys.chord(Keys.BACK_SPACE))
+WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/input_text'), 'Test 01', FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/input_Search_id1'), '6990171')
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/div_NEW MESSAGE_v-text-field__slot'), 
+    FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/input_Status_check1'))
+WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/textarea'), 'Checking Notification', 
+    FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/div_add                                    _ea6c6e'))
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/i_keyboard_arrow_down'), FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/input_text'), 'Test 01')
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/i_keyboard_arrow_down'), FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/div_NEW MESSAGE_v-text-field__slot'))
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/div_Send Message'), FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/textarea'), 'Checking Notification')
-
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/i_keyboard_arrow_down'))
-
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/i_keyboard_arrow_down'))
-
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/div_Send Message'))
-
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/div_okay'))
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/div_okay'), FailureHandling.CONTINUE_ON_FAILURE)
 

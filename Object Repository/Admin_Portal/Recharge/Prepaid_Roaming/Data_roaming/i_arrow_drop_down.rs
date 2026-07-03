@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_arrow_drop_down</name>
+   <tag></tag>
+   <elementGuidId>af3a570e-5ad1-4265-bc84-8fb875279c3a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='pay-aw']/div[6]/div/aside/div[14]/div[2]/div[3]/div/div/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.v-list__group__header.v-list__group__header--sub-group > div.v-list__group__header__prepend-icon > i.v-icon.material-icons.theme--light</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>1cb81229-aee9-493a-b48a-6df5fd6e8545</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>00ee568e-ae67-43b4-a253-df5d156e6810</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-icon material-icons theme--light</value>
+      <webElementGuid>e0172e7a-ee26-4ef3-ba7d-471a5dcb2c9a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>arrow_drop_down</value>
+      <webElementGuid>f1ef11a4-b781-4ed5-aba5-b0f617d35a16</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/div[1]/aside[@class=&quot;v-navigation-drawer v-navigation-drawer--fixed v-navigation-drawer--open theme--light&quot;]/div[@class=&quot;v-list__group v-list__group--active&quot;]/div[@class=&quot;v-list__group__items&quot;]/div[@class=&quot;v-list__group&quot;]/div[@class=&quot;v-list__group__header v-list__group__header--sub-group&quot;]/div[@class=&quot;v-list__group__header__prepend-icon&quot;]/i[@class=&quot;v-icon material-icons theme--light&quot;]</value>
+      <webElementGuid>ecd95028-d75e-4674-a9da-203d34366cb5</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pay-aw']/div[6]/div/aside/div[14]/div[2]/div[3]/div/div/i</value>
+      <webElementGuid>0b5d44b3-b23c-4ad4-8777-166503d9ab59</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Prepaid'])[1]/following::i[1]</value>
+      <webElementGuid>a9d5f266-e78e-42cf-9c47-24d444e58f2f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Data Bundles'])[1]/following::i[1]</value>
+      <webElementGuid>c27f0b90-965d-4ca1-840f-a4718a368f91</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Prepaid Roaming'])[1]/preceding::i[1]</value>
+      <webElementGuid>488eb6e5-26b0-4da7-bba6-0e46eea2d96e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Data Roaming'])[1]/preceding::i[1]</value>
+      <webElementGuid>b45aca4c-435c-4ba1-a636-59fbf5e4d8ef</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='arrow_drop_down']/parent::*</value>
+      <webElementGuid>b5492910-f852-465a-9c2b-4f99a7608fa4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div/i</value>
+      <webElementGuid>e420c89b-63a9-44b2-a876-65eb86e783e0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//i[(text() = 'arrow_drop_down' or . = 'arrow_drop_down')]</value>
+      <webElementGuid>19be6ab0-fa49-4e9f-a0cb-1977388ce53a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

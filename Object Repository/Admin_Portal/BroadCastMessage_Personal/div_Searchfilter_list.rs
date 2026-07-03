@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//div[@id='pay-aw']/div[11]/main/div/div/div[2]/div/div[2]/div[3]</value>
+         <value>//div/div/div[2]/div/div[2]/div[3]</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>40a11328-e3f9-4b2c-8c92-a08865f9b5a6</webElementGuid>
+      <webElementGuid>9d5990af-eee0-426c-94fd-4f0a68d280b0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>flex xs12 sm3</value>
-      <webElementGuid>ebb0cc91-40f5-47dd-a77b-a654d26ec56f</webElementGuid>
+      <webElementGuid>05adadcb-b391-46ec-9648-135b664f0678</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Searchfilter_list</value>
-      <webElementGuid>238c7e8a-b563-4ac2-8eb3-8c5cb86efb89</webElementGuid>
+      <webElementGuid>e13f96d3-858f-4680-817a-cf976502d33e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +47,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;flex xs12 md12&quot;]/div[@class=&quot;v-card v-sheet theme--light&quot;]/div[@class=&quot;v-card__title&quot;]/div[@class=&quot;flex xs12 sm3&quot;]</value>
-      <webElementGuid>87521a8c-c262-4434-b503-6727841c4188</webElementGuid>
+      <webElementGuid>ad4ddd13-8412-48a9-bb7f-54cda39c3b94</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -55,15 +55,15 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='pay-aw']/div[11]/main/div/div/div[2]/div/div[2]/div[3]</value>
-      <webElementGuid>314ecb70-b3f8-4064-961d-ce920bedec7c</webElementGuid>
+      <webElementGuid>85db8c2f-1fc0-4bdc-bf2f-54b048e3b5b5</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:neighbor</name>
       <type>Main</type>
-      <value>(.//*[normalize-space(text()) and normalize-space(.)='Users List'])[2]/following::div[2]</value>
-      <webElementGuid>36d2792a-9d6d-4c28-84be-bac88da7bae4</webElementGuid>
+      <value></value>
+      <webElementGuid>db5eb37d-3b86-48e0-8b01-ada1a2f682d9</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div/div/div[2]/div/div[2]/div[3]</value>
-      <webElementGuid>4341c7b0-1e11-46e5-912d-e5167dd83c87</webElementGuid>
+      <webElementGuid>f0619a79-4f6a-4689-9bc7-bbf7f249c46c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,6 +79,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//div[(text() = 'Searchfilter_list' or . = 'Searchfilter_list')]</value>
-      <webElementGuid>e34be7bb-d6a9-4912-b655-8f5f41963820</webElementGuid>
+      <webElementGuid>e94491e6-d3ce-440a-83c5-53f334abeb16</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

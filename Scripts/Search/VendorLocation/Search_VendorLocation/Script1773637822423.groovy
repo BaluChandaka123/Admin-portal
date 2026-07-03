@@ -17,7 +17,7 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.callTestCase(findTestCase('Search/01Search_page'), [:], FailureHandling.STOP_ON_FAILURE)
+WebUI.click(findTestObject('Admin_Portal/div_Search_1'))
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/i_arrow_drop_down'))
 
@@ -35,6 +35,8 @@ WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/div_Se
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/div_Search'))
 
+WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/td_29750'), 10)
+
 WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/th_Reference'), 20)
 
 WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/th_Vendor'), 10)
@@ -42,8 +44,6 @@ WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/th_Ven
 WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/th_Location Name'), 10)
 
 WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/th_Action'), 10)
-
-WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/td_29750'), 10)
 
 WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/td_Partner Vendor Parent ( 2975 )'), 10)
 

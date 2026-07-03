@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_International</name>
+   <tag></tag>
+   <elementGuidId>39b71d25-3f53-4d90-9951-cca713b2b35e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.v-list__group.v-list__group--active > div.v-list__group__items.v-list__group__items--no-action > div:nth-of-type(3) > a.v-list__tile.v-list__tile--link.theme--light > div.v-list__tile__title</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='pay-aw']/div[6]/div/aside/div[14]/div[2]/div[4]/div[2]/div[3]/a/div[2]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>a13eeabd-c610-41c3-b3dc-72b9f7725d36</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-list__tile__title</value>
+      <webElementGuid>4042336e-c113-476a-9ab3-43464f5e1e39</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>International</value>
+      <webElementGuid>4713d7f5-16d8-4e90-ae0b-b097cee5e058</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/div[1]/aside[@class=&quot;v-navigation-drawer v-navigation-drawer--fixed v-navigation-drawer--open theme--light&quot;]/div[@class=&quot;v-list__group v-list__group--active&quot;]/div[@class=&quot;v-list__group__items&quot;]/div[@class=&quot;v-list__group v-list__group--active&quot;]/div[@class=&quot;v-list__group__items v-list__group__items--no-action&quot;]/div[3]/a[@class=&quot;v-list__tile v-list__tile--link theme--light&quot;]/div[@class=&quot;v-list__tile__title&quot;]</value>
+      <webElementGuid>1424bde2-3d71-4daa-ac48-7334e2d4c3bc</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='pay-aw']/div[6]/div/aside/div[14]/div[2]/div[4]/div[2]/div[3]/a/div[2]</value>
+      <webElementGuid>faa68fe6-1829-4341-bc6f-e8285ef57b4d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Dutch Kingdom'])[2]/following::div[3]</value>
+      <webElementGuid>7fd29627-6bed-4034-bfcd-fc025741f78b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Data Roaming'])[2]/following::div[6]</value>
+      <webElementGuid>5704a01b-2917-486b-b9f2-ab55a0a639cc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Fuel'])[1]/preceding::div[2]</value>
+      <webElementGuid>baaa4b26-0c77-4cc9-8bf2-61640e29e5fd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Sites'])[1]/preceding::div[8]</value>
+      <webElementGuid>a801e98e-b19b-40ca-9801-ef8e46a9feb9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div[2]/div[3]/a/div[2]</value>
+      <webElementGuid>8a512cb2-e7c3-4931-bffa-d1aac5103134</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'International' or . = 'International')]</value>
+      <webElementGuid>d9d9c5ee-82cd-4258-8661-4be69c82b5f2</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

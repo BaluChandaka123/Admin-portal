@@ -6,12 +6,11 @@
    <elementGuidId>a0f58bf1-4ff1-48bb-8160-8781c3a2a046</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value></value>
+         <key>XPATH</key>
+         <value>//a[contains(text(),'TIME')]</value>
       </entry>
       <entry>
-         <key>XPATH</key>
-         <value>//div[@id='pay-aw']/div[7]/main/div/div/div[2]/div/div/div/div[9]/a</value>
+         <key>CSS</key>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>2e69bc2d-a670-4253-9d9d-895ac79d1eae</webElementGuid>
+      <webElementGuid>761eb27e-3551-4ced-b327-b0bf75264239</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -31,7 +30,7 @@
       <name>href</name>
       <type>Main</type>
       <value>/search/vendor/outlets/timings?queryString=29750</value>
-      <webElementGuid>d14aaa13-8ccf-4945-a217-ded46651aa9d</webElementGuid>
+      <webElementGuid>61216475-2e6e-43c8-bbea-baf6ab543b38</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +38,7 @@
       <name>class</name>
       <type>Main</type>
       <value>v-tabs__item</value>
-      <webElementGuid>1682171a-d488-41ab-8990-ecf507c7561b</webElementGuid>
+      <webElementGuid>a5bb687f-1f8a-491d-a4a9-13e0afbe99ba</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +46,7 @@
       <name>data-previous-position</name>
       <type>Main</type>
       <value>static</value>
-      <webElementGuid>87261f56-3218-4e72-a3a0-2a5ab41d12cd</webElementGuid>
+      <webElementGuid>d140352b-d963-46c2-aaf9-abfeccbc2381</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -55,7 +54,7 @@
       <name>text</name>
       <type>Main</type>
       <value> TIME</value>
-      <webElementGuid>249ab26c-c5e5-4c71-a0b2-7a4c3cb07f73</webElementGuid>
+      <webElementGuid>e67040bb-66e1-476c-bbd8-dc5b8c103978</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +62,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;v-tabs&quot;]/div[@class=&quot;v-tabs__bar theme--light white&quot;]/div[@class=&quot;v-tabs__wrapper&quot;]/div[@class=&quot;v-tabs__container v-tabs__container--grow&quot;]/div[@class=&quot;v-tabs__div&quot;]/a[@class=&quot;v-tabs__item&quot;]</value>
-      <webElementGuid>e0006e95-d9eb-417d-9f07-79777fa39b11</webElementGuid>
+      <webElementGuid>900c9fb1-3963-4047-b5bb-a45eaf20123a</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -71,7 +70,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='pay-aw']/div[7]/main/div/div/div[2]/div/div/div/div[9]/a</value>
-      <webElementGuid>0c7f0942-2df7-4044-b29e-84c17099b3b4</webElementGuid>
+      <webElementGuid>bc498939-726a-4d3f-96c4-ea0535c43262</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +78,7 @@
       <name>xpath:link</name>
       <type>Main</type>
       <value>//a[contains(text(),'TIME')]</value>
-      <webElementGuid>59cc7807-2e0d-4935-bd6d-f37f3f777463</webElementGuid>
+      <webElementGuid>f9070210-4ba1-4ca9-8ba4-bebf505395f7</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +86,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='MARKET PLACE'])[1]/following::a[1]</value>
-      <webElementGuid>03d8877b-3ba1-477c-8cd3-93991b7c7653</webElementGuid>
+      <webElementGuid>8c10e6ab-b6ee-4024-8f9f-12e64918e396</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +94,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='HOLIDAYS'])[1]/following::a[2]</value>
-      <webElementGuid>5a4b95b6-192f-43e1-b976-18ca592316b5</webElementGuid>
+      <webElementGuid>74a5610c-8a4a-4bf0-8b51-ebde25a50582</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +102,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Voice Call Notification'])[1]/preceding::a[1]</value>
-      <webElementGuid>0209c8ad-1893-4db4-976f-f2d02c73ab29</webElementGuid>
+      <webElementGuid>c83efe12-f4d0-402a-9ab6-878e74df7288</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,7 +110,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='EDIT'])[1]/preceding::a[2]</value>
-      <webElementGuid>8dfa90ba-0a7b-4970-acec-f9564d76e17c</webElementGuid>
+      <webElementGuid>ab32e834-e76d-4327-8084-0079e3af0ff7</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,7 +118,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='TIME']/parent::*</value>
-      <webElementGuid>b986c5a7-5d74-4b9f-9c47-73aedfd7cf40</webElementGuid>
+      <webElementGuid>4a6f0398-0e0d-4012-bf26-f5c452fa3a8a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -127,7 +126,7 @@
       <name>xpath:href</name>
       <type>Main</type>
       <value>//a[contains(@href, '/search/vendor/outlets/timings?queryString=29750')]</value>
-      <webElementGuid>4ff7e168-b385-4c1c-a0c1-4f61d4ea5a5c</webElementGuid>
+      <webElementGuid>fbd1eb4c-cd7b-4371-9e9e-cdc69ccd29f5</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -135,7 +134,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div/div[9]/a</value>
-      <webElementGuid>670f9151-fbe1-421a-81a2-d7df5567a43a</webElementGuid>
+      <webElementGuid>a9aaa323-e309-4247-a7ad-e75194645e37</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -143,6 +142,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//a[@href = '/search/vendor/outlets/timings?queryString=29750' and (text() = ' TIME' or . = ' TIME')]</value>
-      <webElementGuid>98455b6b-ef55-4b81-b202-7b80cd685623</webElementGuid>
+      <webElementGuid>be997f88-f1bf-4760-97e9-dbb9375a25ab</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

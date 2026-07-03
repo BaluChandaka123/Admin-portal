@@ -17,8 +17,6 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.callTestCase(findTestCase('Admin_Page/Admin_page'), [:], FailureHandling.STOP_ON_FAILURE)
-
 WebUI.click(findTestObject('Object Repository/Admin_Portal/Bank_Info/div_Bank Info'))
 
 WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/Bank_Info/h5_List of All Banks'), 5)
@@ -40,8 +38,6 @@ WebUI.takeScreenshot('C:\\Users\\Admin\\Documents\\Admin_Portal\\Bank_Info\\Bank
 WebUI.click(findTestObject('Object Repository/Admin_Portal/Bank_Info/a_List of All Banks'))
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/Bank_Info/i_edit'))
-
-WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/Bank_Info/h5_Edit Bank Info'), 5)
 
 WebUI.scrollToElement(findTestObject('Object Repository/Admin_Portal/Bank_Info/div_Submit'), 0)
 

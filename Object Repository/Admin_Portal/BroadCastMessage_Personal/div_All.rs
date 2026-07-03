@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//div[@id='pay-aw']/div[8]/div/div/div[4]/a/div/div</value>
+         <value>//div[@class='v-btn__content']/i[text()='account_circle']</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>b682ff0e-c96f-4a2b-b588-c4c8aafb0bb6</webElementGuid>
+      <webElementGuid>9e60f5d9-8246-4a14-b976-2ba28916e9a4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>v-list__tile__title</value>
-      <webElementGuid>bbda1fbb-ad63-4750-b7fc-589269e416ce</webElementGuid>
+      <webElementGuid>46a6c1e5-3957-4326-81d4-308192725aec</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>text</name>
       <type>Main</type>
       <value>All</value>
-      <webElementGuid>c6859c74-7cfb-4d3b-b456-593f5d37d155</webElementGuid>
+      <webElementGuid>2498ddc8-f14a-4fd7-90c7-57c29a63b60e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +47,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;pay-aw&quot;)/div[@class=&quot;v-menu__content theme--light v-menu__content--auto menuable__content__active&quot;]/div[@class=&quot;v-select-list v-card theme--light&quot;]/div[@class=&quot;v-list theme--light&quot;]/div[4]/a[@class=&quot;v-list__tile v-list__tile--link theme--light&quot;]/div[@class=&quot;v-list__tile__content&quot;]/div[@class=&quot;v-list__tile__title&quot;]</value>
-      <webElementGuid>4fffd589-1ee1-457f-9170-84fb715a11e1</webElementGuid>
+      <webElementGuid>100c856e-addb-4589-9b77-0afec330330c</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -55,7 +55,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='pay-aw']/div[8]/div/div/div[4]/a/div/div</value>
-      <webElementGuid>c9fb9d58-e912-4703-9f5f-69e8195656ed</webElementGuid>
+      <webElementGuid>50d6fd3b-19f9-409a-a10f-caf0538b7e1b</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -63,7 +63,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Send Message'])[1]/following::div[15]</value>
-      <webElementGuid>12ca0825-8d18-4252-86f7-c9aeb3e85bcd</webElementGuid>
+      <webElementGuid>ef94f489-1787-4a9a-9338-90144d953a04</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Cancel'])[2]/following::div[17]</value>
-      <webElementGuid>c578661d-4ab3-4388-8f19-95763a5410b9</webElementGuid>
+      <webElementGuid>ec05c1e4-c399-4ed8-9efb-d0f4d75fd368</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Users List'])[1]/preceding::div[1]</value>
-      <webElementGuid>114dfb53-b89d-45bc-8fa7-818f80dce1d1</webElementGuid>
+      <webElementGuid>a72d46cb-59fc-439a-8a58-2d41719d95b8</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Settings'])[1]/preceding::div[2]</value>
-      <webElementGuid>a49b6e4e-9e42-482d-b3c2-77e22477526c</webElementGuid>
+      <webElementGuid>2e9418fa-90b2-4bbe-937b-d0027305746b</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='All']/parent::*</value>
-      <webElementGuid>464c74a2-9a87-408e-be6c-c5e32a581165</webElementGuid>
+      <webElementGuid>3c6d68d9-c29a-493e-ac3c-4e1c5e543874</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +103,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[4]/a/div/div</value>
-      <webElementGuid>2f341713-f70c-440f-9b41-72e138d3c4d6</webElementGuid>
+      <webElementGuid>0d0ee683-5e25-459a-bbea-47559962ae46</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,6 +111,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//div[(text() = 'All' or . = 'All')]</value>
-      <webElementGuid>38f31bc4-c018-4db6-bbe4-98955b2e5855</webElementGuid>
+      <webElementGuid>bdb0622e-4909-4c1d-bed6-fdccd65855ee</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

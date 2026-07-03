@@ -17,10 +17,6 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.callTestCase(findTestCase('Admin_Page/Admin_page'), [:], FailureHandling.STOP_ON_FAILURE)
-
-WebUI.click(findTestObject('Admin_Portal/BroadCastMessage_Personal/Page_Pay.aw/div_Broadcast Message'))
-
 WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/div_Business User'), 
     5)
 

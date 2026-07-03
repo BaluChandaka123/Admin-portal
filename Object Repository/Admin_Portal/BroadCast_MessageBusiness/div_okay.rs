@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//div[@id='pay-aw']/div[2]/div/div/div[2]/button/div</value>
+         <value>//div[(text() = 'okay' or . = 'okay')]</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>a2196ec0-f26d-4455-9a1e-6fa61f943702</webElementGuid>
+      <webElementGuid>2abd3577-02bb-4754-a62f-b81ede82cd9e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>v-btn__content</value>
-      <webElementGuid>ce1ce1db-4fb6-4960-8e6e-dfcc009f0278</webElementGuid>
+      <webElementGuid>f3946c46-57cc-4060-b64b-e17f683765dd</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>text</name>
       <type>Main</type>
       <value>okay</value>
-      <webElementGuid>31dc0c9e-05cd-45e1-ac40-877f6c4557d7</webElementGuid>
+      <webElementGuid>4060049b-e308-4392-97ea-967f30bc38c3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +47,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;pay-aw&quot;)/div[@class=&quot;v-dialog__content v-dialog__content--active&quot;]/div[@class=&quot;v-dialog v-dialog--active v-dialog--persistent&quot;]/div[@class=&quot;v-card v-sheet theme--dark success&quot;]/div[@class=&quot;v-card__actions&quot;]/button[@class=&quot;v-btn theme--light white&quot;]/div[@class=&quot;v-btn__content&quot;]</value>
-      <webElementGuid>a6776e24-45b1-425b-b736-5f80f808781c</webElementGuid>
+      <webElementGuid>059e7f3b-c10a-4175-b51b-48d6e96b99e9</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -55,7 +55,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='pay-aw']/div[2]/div/div/div[2]/button/div</value>
-      <webElementGuid>b8cb2440-d55a-4935-a154-4596174917b0</webElementGuid>
+      <webElementGuid>5a34d916-c14d-4eea-baf3-7e474c49bd73</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -63,7 +63,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Request submitted, notification broadcast is in progress'])[1]/following::div[3]</value>
-      <webElementGuid>6d484bfd-0cd2-477f-be63-5e7a0387bbb9</webElementGuid>
+      <webElementGuid>4724b22b-89fb-45bd-9884-4c87953c70af</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='okay'])[2]/preceding::div[8]</value>
-      <webElementGuid>9031d27f-344a-4592-b37a-c19b819d294d</webElementGuid>
+      <webElementGuid>70be07a3-9bc4-46ff-b106-1b3eddf49c2a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Please stand by'])[1]/preceding::div[13]</value>
-      <webElementGuid>4d178df0-e9a1-4dcc-a3ad-45753f3aa767</webElementGuid>
+      <webElementGuid>7e1e5e03-300c-4595-8485-e9389eb2e184</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='okay']/parent::*</value>
-      <webElementGuid>43583176-651d-40da-a7a3-9013c3f14422</webElementGuid>
+      <webElementGuid>74f44577-d9b1-419d-9a0a-187537e8b17f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//button/div</value>
-      <webElementGuid>d46714fc-bece-46e9-a233-ccdb2c89a894</webElementGuid>
+      <webElementGuid>caa2adb1-feb4-4917-975a-b9fd941ddf84</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,6 +103,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//div[(text() = 'okay' or . = 'okay')]</value>
-      <webElementGuid>08f8c4ac-00d9-4a3f-96d2-67707222b0ee</webElementGuid>
+      <webElementGuid>5523ff40-8ec0-4772-9587-561318e3a425</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

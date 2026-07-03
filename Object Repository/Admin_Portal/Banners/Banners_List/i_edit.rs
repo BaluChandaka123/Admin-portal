@@ -11,7 +11,7 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//div[@id='pay-aw']/div[179]/main/div/div/div[2]/div/div/div[3]/div/table/tbody/tr/td[7]/a/div/i</value>
+         <value>(//i[(text() = 'edit' or . = 'edit')])[1]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>i</value>
-      <webElementGuid>31a32044-d951-421b-90f1-860701bcfadc</webElementGuid>
+      <webElementGuid>eb8f4c57-87a1-4fc7-8d19-e54dccca3396</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>aria-hidden</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>ef833c93-7c82-4981-b21c-49be467544af</webElementGuid>
+      <webElementGuid>a1f08da9-3977-4408-bc1f-8915cf69a82d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +39,7 @@
       <name>class</name>
       <type>Main</type>
       <value>v-icon material-icons theme--light primary--text</value>
-      <webElementGuid>2b1a9738-1382-452d-a27b-3243c6ba0a7c</webElementGuid>
+      <webElementGuid>e3fcfd85-efc7-40f8-abe3-4195f2728363</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <name>text</name>
       <type>Main</type>
       <value>edit</value>
-      <webElementGuid>5e9adfd9-66b8-40c6-98da-1770b9d15776</webElementGuid>
+      <webElementGuid>f4d1a0de-3259-494c-902f-2d494b6a3ea8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +55,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;layout row&quot;]/div[@class=&quot;flex xs12&quot;]/div[@class=&quot;v-card v-sheet theme--light&quot;]/div[@class=&quot;elevation-1&quot;]/div[@class=&quot;v-table__overflow&quot;]/table[@class=&quot;v-datatable v-table theme--light&quot;]/tbody[1]/tr[1]/td[@class=&quot;text-xs-center&quot;]/a[@class=&quot;v-btn v-btn--flat v-btn--small theme--light primary--text v-btn v-btn--floating v-btn--outline v-btn--depressed v-btn--small theme--light primary--text&quot;]/div[@class=&quot;v-btn__content&quot;]/i[@class=&quot;v-icon material-icons theme--light primary--text&quot;]</value>
-      <webElementGuid>46d906b4-75f9-449e-b38a-0c38ac03990a</webElementGuid>
+      <webElementGuid>7231776d-af6b-4f21-beed-0c366274da1f</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -63,7 +63,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='pay-aw']/div[179]/main/div/div/div[2]/div/div/div[3]/div/table/tbody/tr/td[7]/a/div/i</value>
-      <webElementGuid>7c755d2d-70ce-4d63-bd35-37a6441c0230</webElementGuid>
+      <webElementGuid>d2ed5e89-b32a-4f86-b533-2d988a365918</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Desc'])[1]/following::i[1]</value>
-      <webElementGuid>bd4d0bba-b652-406b-b1bf-4c2d556b1514</webElementGuid>
+      <webElementGuid>7dd2892e-0615-4228-9e0b-ec8f8676614f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +79,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Diksha'])[1]/following::i[1]</value>
-      <webElementGuid>a27cd1d1-7c29-43e3-ab78-de095c118739</webElementGuid>
+      <webElementGuid>1778de40-6c90-497c-84c5-16292f69a9eb</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +87,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Starbucks'])[1]/preceding::i[1]</value>
-      <webElementGuid>198e7599-1566-428d-b696-bb5063d055d7</webElementGuid>
+      <webElementGuid>b2d12bad-1fe4-490f-9b84-f4462bb292d3</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +95,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Starbucks'])[2]/preceding::i[2]</value>
-      <webElementGuid>96bfec4f-3735-46e2-8e57-b727c75a8696</webElementGuid>
+      <webElementGuid>933040af-b405-42e0-8ea7-4f78378175b4</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +103,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='edit']/parent::*</value>
-      <webElementGuid>c963d2e6-6d5b-4f00-ac2b-0d0da5bb95b5</webElementGuid>
+      <webElementGuid>2dfd156d-385a-41f3-87b4-48187e89bf42</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,7 +111,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//td[7]/a/div/i</value>
-      <webElementGuid>aed5a9b7-ff61-49b0-95cf-04e52809097c</webElementGuid>
+      <webElementGuid>b1304894-8e63-44cb-9ca6-543b258341f5</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,6 +119,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//i[(text() = 'edit' or . = 'edit')]</value>
-      <webElementGuid>cdb9adb9-6b6f-4f70-9906-40995a77d650</webElementGuid>
+      <webElementGuid>3cba9247-4efa-4cee-8367-15b403685170</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

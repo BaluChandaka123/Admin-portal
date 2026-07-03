@@ -6,12 +6,12 @@
    <elementGuidId>70c28e71-951b-43c6-a82a-94b806574bf2</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>div.v-dialog.v-dialog--active > div.v-card.v-sheet.theme--light > div.v-card__actions > button.v-btn.theme--light.primary > div.v-btn__content</value>
+         <key>XPATH</key>
+         <value>//*/text()[normalize-space(.)='CLOSE']/parent::*</value>
       </entry>
       <entry>
-         <key>XPATH</key>
-         <value>//div[@id='pay-aw']/div[107]/div/div/div[5]/button[2]/div</value>
+         <key>CSS</key>
+         <value>div.v-dialog.v-dialog--active > div.v-card.v-sheet.theme--light > div.v-card__actions > button.v-btn.theme--light.primary > div.v-btn__content</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>75483e9a-83ab-402c-b7ce-17de461bf213</webElementGuid>
+      <webElementGuid>b5ee1408-d72b-49c1-994e-747e5f6810d1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>v-btn__content</value>
-      <webElementGuid>0da47b3f-57b6-43ce-bbfe-2d93eff8c22b</webElementGuid>
+      <webElementGuid>9137dde5-d7b4-475d-86fb-2032ddc38309</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -41,7 +41,7 @@
       <value>
                                                 CLOSE
                                             </value>
-      <webElementGuid>c3d5ad27-d71a-46aa-9d29-78270f5d5bd6</webElementGuid>
+      <webElementGuid>81744464-d23d-4298-a72c-b2b577c8614e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,7 +49,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;pay-aw&quot;)/div[@class=&quot;v-dialog__content v-dialog__content--active&quot;]/div[@class=&quot;v-dialog v-dialog--active&quot;]/div[@class=&quot;v-card v-sheet theme--light&quot;]/div[@class=&quot;v-card__actions&quot;]/button[@class=&quot;v-btn theme--light primary&quot;]/div[@class=&quot;v-btn__content&quot;]</value>
-      <webElementGuid>f18e2d47-6a8b-4fa6-bbc1-d77fdbe21cbc</webElementGuid>
+      <webElementGuid>216d8c74-1922-42a8-a2dc-5a4ee0594ea8</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -57,7 +57,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='pay-aw']/div[107]/div/div/div[5]/button[2]/div</value>
-      <webElementGuid>ecebb636-5c3f-4216-99b9-26f7b2764f63</webElementGuid>
+      <webElementGuid>1ca56867-07a5-400e-b8b0-d7d3b442855d</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -65,7 +65,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Delete'])[1]/following::div[2]</value>
-      <webElementGuid>ea5c33bc-23da-40cd-8cc3-bd2e59733fc2</webElementGuid>
+      <webElementGuid>424002f4-35a3-4bee-b476-7f104f3cd8a6</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -73,7 +73,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='NEW MESSAGE'])[1]/preceding::div[22]</value>
-      <webElementGuid>eef39731-9714-4334-afb2-d0a3dc75ff66</webElementGuid>
+      <webElementGuid>df8f281c-6fcd-449c-a7ae-d2f2541ca3bd</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -81,7 +81,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Settings'])[1]/preceding::div[23]</value>
-      <webElementGuid>00965e0f-2248-46a8-a4e2-cd4bcfe7679a</webElementGuid>
+      <webElementGuid>907ea6b2-fe4a-4f7a-9528-7bcde89051c9</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -89,7 +89,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='CLOSE']/parent::*</value>
-      <webElementGuid>ee879d41-ac59-4dac-96e5-3fdda53492b0</webElementGuid>
+      <webElementGuid>e15297ea-8033-46ba-98f3-2e7b332f8249</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -97,7 +97,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[5]/button[2]/div</value>
-      <webElementGuid>a50e3dd9-547a-4dca-ae9f-1f82c61acf08</webElementGuid>
+      <webElementGuid>b3805948-8270-4325-96c6-88a9c03736b8</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -109,6 +109,6 @@
                                             ' or . = '
                                                 CLOSE
                                             ')]</value>
-      <webElementGuid>be61db1b-f68a-4ca7-b49f-ae9c42cef1d9</webElementGuid>
+      <webElementGuid>1271a51a-2d6c-4d24-bd0d-7652b8edf4b7</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

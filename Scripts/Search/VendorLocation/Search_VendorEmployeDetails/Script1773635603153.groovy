@@ -17,8 +17,6 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.callTestCase(findTestCase('Search/VendorLocation/Search_VendorLocation'), [:], FailureHandling.STOP_ON_FAILURE)
-
 WebUI.scrollToElement(findTestObject('Object Repository/Admin_Portal/a_EMPLOYEES'), 10)
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/a_EMPLOYEES'))
@@ -71,9 +69,9 @@ WebUI.click(findTestObject('Object Repository/Admin_Portal/div_manager'), Failur
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/div_manager_1'))
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/div_UPDATE'))
+WebUI.click(findTestObject('Admin_Portal/Search/Search_vendorEmployee/div_UPDATE'))
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/div_okay'))
+WebUI.click(findTestObject('Admin_Portal/Search/Search_vendorEmployee/div_okay'))
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/a_Employees (1)'))
 
@@ -105,9 +103,9 @@ WebUI.click(findTestObject('Object Repository/Admin_Portal/div_manager'))
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/div_manager_1'))
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/div_UPDATE'))
+WebUI.click(findTestObject('Admin_Portal/Search/Search_vendorEmployee/div_UPDATE'))
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/div_okay'))
+WebUI.click(findTestObject('Admin_Portal/Search/Search_vendorEmployee/div_okay'))
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/input_Edit Employees_Last'))
 

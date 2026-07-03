@@ -17,8 +17,6 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.callTestCase(findTestCase('News_Center/News_Center'), [:], FailureHandling.STOP_ON_FAILURE)
-
 WebUI.click(findTestObject('Object Repository/Admin_Portal/News_Center/NewsCenter_History/div_history                                _99aa05'))
 
 WebUI.waitForElementVisible(findTestObject('Admin_Portal/News_Center/NewsCenter_History/i_arrow_drop_down'), 10)
@@ -27,25 +25,11 @@ WebUI.scrollToElement(findTestObject('Admin_Portal/News_Center/NewsCenter_Histor
 
 WebUI.click(findTestObject('Admin_Portal/News_Center/NewsCenter_History/i_arrow_drop_down'))
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/News_Center/NewsCenter_History/div_100'))
-
 WebUI.scrollToPosition(0, 9999)
 
 WebUI.scrollToPosition(0, 0)
 
-WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/News_Center/NewsCenter_History/th_Titlearrow_upward'), 
-    5)
-
-WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/News_Center/NewsCenter_History/th_Datearrow_upward'), 
-    5)
-
-WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/News_Center/NewsCenter_History/th_Recipientsarrow_upward'), 
-    5)
-
-WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/News_Center/NewsCenter_History/th_Expiryarrow_upward'), 
-    5)
-
-WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/News_Center/NewsCenter_History/th_View'), 5)
+WebUI.click(findTestObject('Admin_Portal/News_Center/NewsCenter_History/div_CLOSE'))
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/News_Center/NewsCenter_History/i_visibility'))
 

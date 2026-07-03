@@ -11,7 +11,7 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//input[@type = 'text']</value>
+         <value>//input[@type = 'file']</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>bcd30bea-245a-4ed3-a0a4-4e467e89f0b7</webElementGuid>
+      <webElementGuid>928a1ec3-665e-4658-b0da-5e65f9cae368</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>aria-label</name>
       <type>Main</type>
       <value>Select Images</value>
-      <webElementGuid>19c73655-8dab-4650-be12-854602196d7a</webElementGuid>
+      <webElementGuid>e6dcf70c-6ad4-4d37-89d6-bb373aa82bf0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +39,7 @@
       <name>type</name>
       <type>Main</type>
       <value>text</value>
-      <webElementGuid>8a84aba7-f8a7-4122-969f-9cdd1ebb9870</webElementGuid>
+      <webElementGuid>5aa0516c-183b-4a02-9642-0784eff1270a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +47,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;layout row&quot;]/div[@class=&quot;flex xs12&quot;]/div[@class=&quot;v-card v-sheet theme--light&quot;]/div[@class=&quot;v-stepper v-stepper--is-booted theme--light&quot;]/div[@class=&quot;v-stepper__items&quot;]/div[@class=&quot;v-stepper__content&quot;]/div[@class=&quot;v-stepper__wrapper&quot;]/div[@class=&quot;flex xs12 md5&quot;]/div[@class=&quot;mb-5 pa-3 text-xs-center text-sm-center text-md-center text-lg-center v-card v-sheet theme--light&quot;]/div[@class=&quot;v-input v-text-field v-text-field--enclosed v-text-field--outline v-input--is-focused theme--light primary--text&quot;]/div[@class=&quot;v-input__control&quot;]/div[@class=&quot;v-input__slot&quot;]/div[@class=&quot;v-text-field__slot&quot;]/input[1]</value>
-      <webElementGuid>c17fd8b9-c6af-48d2-88cb-7fd3dde4c9bb</webElementGuid>
+      <webElementGuid>c1b98a5f-0ae7-4c60-95d4-68269836ced4</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -55,7 +55,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>(//input[@type='text'])[8]</value>
-      <webElementGuid>5a8948d1-bba9-422a-a051-23771c4df269</webElementGuid>
+      <webElementGuid>0ef859b2-2869-48fa-a2c7-709a72fdd542</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -63,7 +63,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='pay-aw']/div[11]/main/div/div/div[2]/div/div/div[2]/div[2]/div[3]/div/div/div/div/div/div/div/input</value>
-      <webElementGuid>5a69d213-1c91-474d-b834-76f3b8f96f85</webElementGuid>
+      <webElementGuid>171722c8-46c3-4745-8e95-5b08161608a1</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[3]/div/div/div/div/div/div/div/input</value>
-      <webElementGuid>0cfe56e7-d4a6-496a-9515-6d720f76602e</webElementGuid>
+      <webElementGuid>599c9c3f-3765-4b53-b330-a14f7015106f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,6 +79,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@type = 'text']</value>
-      <webElementGuid>3f22e6cf-e987-4f94-8945-d8ad63e026de</webElementGuid>
+      <webElementGuid>a83354b5-1eb8-4809-ab1d-bab82ae10d9c</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

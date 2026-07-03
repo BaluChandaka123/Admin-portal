@@ -17,8 +17,6 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.callTestCase(findTestCase('News_Center/News_Center'), [:], FailureHandling.STOP_ON_FAILURE)
-
 WebUI.click(findTestObject('Object Repository/Admin_Portal/News_Center/NewsCenter_Users/div_HISTORY_v-input--selection-controls__ripple'))
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/News_Center/NewsCenter_Users/i_arrow_drop_down'))

@@ -11,7 +11,7 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//div[@id='pay-aw']/div[22]/main/div/div/div[4]/div/div/div/div/div/div/div</value>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='Preview'])[1]/following::div[8]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>4aebbfbe-0b0f-421b-bbb0-bb082f11fc68</webElementGuid>
+      <webElementGuid>d88c7c61-c824-4bb1-8608-95f6b87e9c82</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -32,7 +32,7 @@
       <type>Main</type>
       <value>Marketplace Wallet:
                                                         2975005 </value>
-      <webElementGuid>0a3462ad-22fe-435d-a40e-d603a216ce9f</webElementGuid>
+      <webElementGuid>7c29610a-3b21-4888-801d-57ae12297160</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -40,7 +40,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;flex xs12&quot;]/div[@class=&quot;v-card v-sheet theme--light white&quot;]/div[@class=&quot;layout row wrap align-center&quot;]/div[@class=&quot;flex xs12 md6&quot;]/div[@class=&quot;v-card v-card--flat v-sheet theme--light&quot;]/div[@class=&quot;v-card__text&quot;]/div[@class=&quot;container fluid&quot;]/div[1]</value>
-      <webElementGuid>8e6a959e-b5b9-4423-8055-7430ad3ed263</webElementGuid>
+      <webElementGuid>6a29560d-be0f-4bca-8e96-b493d906a37c</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -48,7 +48,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='pay-aw']/div[22]/main/div/div/div[4]/div/div/div/div/div/div/div</value>
-      <webElementGuid>a0d5c77d-849e-49b2-9977-faacd31276bf</webElementGuid>
+      <webElementGuid>ecb4539d-04e4-449b-93e1-84fd9d0fe08a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -56,7 +56,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Preview'])[1]/following::div[8]</value>
-      <webElementGuid>f088ca70-4a80-415f-ae0a-e42996b6188e</webElementGuid>
+      <webElementGuid>54b3fa12-73ca-45e9-952d-dffcb52cf40e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -64,7 +64,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Configuration'])[1]/following::div[9]</value>
-      <webElementGuid>545b8358-1421-4478-9bab-de1414b70e2c</webElementGuid>
+      <webElementGuid>3aa178d6-ff42-44a9-be8b-75800a54145c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -72,7 +72,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[4]/div/div/div/div/div/div/div</value>
-      <webElementGuid>1187f3a3-c721-4e93-a0fc-db6d09e26e1e</webElementGuid>
+      <webElementGuid>ae89ebd9-0408-460e-86ae-3861e4066e06</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -82,6 +82,6 @@
       <value>//div[(text() = 'Marketplace Wallet:
                                                         2975005 ' or . = 'Marketplace Wallet:
                                                         2975005 ')]</value>
-      <webElementGuid>6e6405ea-0e7c-4272-a120-e247bbe279d6</webElementGuid>
+      <webElementGuid>d57d49da-b306-4563-87cc-30dc7abac2c4</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

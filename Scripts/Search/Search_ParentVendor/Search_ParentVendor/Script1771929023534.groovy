@@ -17,8 +17,6 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.callTestCase(findTestCase('Search/01Search_page'), [:], FailureHandling.STOP_ON_FAILURE)
-
 WebUI.click(findTestObject('Object Repository/Admin_Portal/i_arrow_drop_down'))
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/div_Parent Vendor'))
@@ -61,9 +59,9 @@ WebUI.waitForElementVisible(findTestObject('Admin_Portal/textarea_Bill Payments_
 
 WebUI.verifyElementText(findTestObject('Object Repository/Admin_Portal/textarea_Bill Payments_item_description_1'), '')
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/div_UPDATE'))
+WebUI.click(findTestObject('Admin_Portal/Search/Search_vendorEmployee/div_UPDATE'))
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/div_okay'))
+WebUI.click(findTestObject('Admin_Portal/Search/New search_parentVendor/div_okay'))
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/a_LOCATIONS'))
 

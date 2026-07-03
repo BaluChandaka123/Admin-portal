@@ -17,8 +17,6 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.callTestCase(findTestCase('Admin_Page/Admin_page'), [:], FailureHandling.STOP_ON_FAILURE)
-
 WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/div_Pay.aw'), 3)
 
 WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/div_Hi, brijeshadmin diksha'), 3)
@@ -39,11 +37,9 @@ WebUI.click(findTestObject('Object Repository/Admin_Portal/div_Spanish'))
 
 WebUI.setEncryptedText(findTestObject('Object Repository/Admin_Portal/input_Enter Password_passwords'), 'iGDxf8hSRT4=')
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/div_update'))
+WebUI.click(findTestObject('Admin_Portal/div_update'))
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/div_Okay'))
-
-WebUI.navigateToUrl('https://stg-admin.pay.aw/settings')
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/i_chevron_right'))
 
@@ -56,8 +52,4 @@ WebUI.setEncryptedText(findTestObject('Object Repository/Admin_Portal/input_Ente
 WebUI.click(findTestObject('Object Repository/Admin_Portal/div_actualizar'))
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/div_Okay'))
-
-WebUI.navigateToUrl('https://stg-admin.pay.aw/settings')
-
-WebUI.closeBrowser()
 

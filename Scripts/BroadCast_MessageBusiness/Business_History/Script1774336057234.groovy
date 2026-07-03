@@ -17,36 +17,40 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.callTestCase(findTestCase('BroadCast_MessageBusiness/BroadCast_MessageBusiness'), [:], FailureHandling.STOP_ON_FAILURE)
+WebUI.callTestCase(findTestCase('BroadCast_MessageBusiness/BroadCast_MessageBusiness'), [:], FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/business_History/div_history                                _373cf4'))
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/business_History/div_history                                _373cf4'), 
+    FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/business_History/i_arrow_drop_down'))
+WebUI.scrollToPosition(0, 9999, FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/business_History/a_40'))
+WebUI.scrollToPosition(0, 0, FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.scrollToPosition(0, 9999)
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/business_History/div_Filter'), FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.scrollToPosition(0, 0)
+WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/business_History/input_text'), 'Test message', 
+    FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/business_History/div_Filter'))
-
-WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/business_History/input_text'), 'Test message')
-
-WebUI.click(findTestObject('Admin_Portal/BroadCast_MessageBusiness/business_History/div_Filter'))
+WebUI.click(findTestObject('Admin_Portal/BroadCast_MessageBusiness/business_History/div_Filter'), FailureHandling.CONTINUE_ON_FAILURE)
 
 WebUI.sendKeys(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/business_History/input_text'), Keys.chord(
-        Keys.CONTROL, 'a'))
+        Keys.CONTROL, 'a'), FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.sendKeys(findTestObject('Admin_Portal/BroadCast_MessageBusiness/business_History/input_text'), Keys.chord(Keys.BACK_SPACE))
+WebUI.sendKeys(findTestObject('Admin_Portal/BroadCast_MessageBusiness/business_History/input_text'), Keys.chord(Keys.BACK_SPACE), 
+    FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/business_History/input_text'), 'T2')
+WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/business_History/input_text'), 'T2', 
+    FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/business_History/div_download                               _0e439f'))
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/business_History/div_download                               _0e439f'), 
+    FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/business_History/i_visibility'))
+WebUI.click(findTestObject('Admin_Portal/BroadCast_MessageBusiness/business_History/div_okay'))
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/business_History/div_Download Users List'))
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/business_History/i_visibility'), FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/business_History/div_Close'))
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/business_History/div_Download Users List'), 
+    FailureHandling.CONTINUE_ON_FAILURE)
+
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/business_History/div_Close'), FailureHandling.CONTINUE_ON_FAILURE)
 

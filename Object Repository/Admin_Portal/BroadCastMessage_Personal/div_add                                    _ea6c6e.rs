@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//div[@id='pay-aw']/div[11]/main/div/div/div[2]/div/div/button/div</value>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='>'])[1]/following::div[4]</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>65ca8249-6044-48bf-8b63-74f517cf6bb8</webElementGuid>
+      <webElementGuid>723f3b15-0264-4bad-9a45-5e1352f15bf6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>v-btn__content</value>
-      <webElementGuid>2e11ec77-b632-42f3-b0ed-5277e1dd87e8</webElementGuid>
+      <webElementGuid>da3e2c1d-3f0e-470c-ade5-41603054323b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -41,7 +41,7 @@
       <value>add 
                                         NEW MESSAGE
                                     </value>
-      <webElementGuid>6eadd7b7-e380-493e-a9f3-73f9c27302ed</webElementGuid>
+      <webElementGuid>dbe26adb-6ccf-4da0-b1c0-be2cc6dca057</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,7 +49,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;flex xs12 md12&quot;]/div[@class=&quot;v-card v-sheet theme--light&quot;]/div[@class=&quot;v-card__title v-card__title--primary&quot;]/button[@class=&quot;v-btn v-btn--small theme--light primary&quot;]/div[@class=&quot;v-btn__content&quot;]</value>
-      <webElementGuid>f2d91f83-3851-485d-92cd-34bccaf3786c</webElementGuid>
+      <webElementGuid>7ff19c42-e1c7-4fc5-bfd1-8a0cd83e05d4</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -57,7 +57,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='pay-aw']/div[11]/main/div/div/div[2]/div/div/button/div</value>
-      <webElementGuid>912cf4d4-a1fb-41ee-8493-d19d08b71d3b</webElementGuid>
+      <webElementGuid>2e622408-7968-4afa-ac1e-6f6b712e686d</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -65,7 +65,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Personal User'])[2]/following::div[4]</value>
-      <webElementGuid>a832ec18-f79e-4a18-90cb-d128dd092274</webElementGuid>
+      <webElementGuid>b9d35562-61d5-4e38-9250-cce60c907861</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -73,7 +73,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='>'])[1]/following::div[4]</value>
-      <webElementGuid>42781e1d-7276-40aa-a880-a8f0c5046679</webElementGuid>
+      <webElementGuid>591c6210-6846-4700-9b55-235a341fc93f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -81,7 +81,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/div/div/button/div</value>
-      <webElementGuid>c1b74827-8b1b-4fe2-b4d2-53858021d43c</webElementGuid>
+      <webElementGuid>03062ab4-e6cb-4ee5-83b5-0d10c48aeada</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,6 +93,6 @@
                                     ' or . = 'add 
                                         NEW MESSAGE
                                     ')]</value>
-      <webElementGuid>f9f9766e-0671-4880-829e-3f9155931b99</webElementGuid>
+      <webElementGuid>62d90560-a4c5-414b-a6d6-8513f26cfbf2</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

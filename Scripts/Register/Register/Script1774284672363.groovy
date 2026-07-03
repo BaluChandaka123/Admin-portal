@@ -17,8 +17,6 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.callTestCase(findTestCase('Admin_Page/Admin_page'), [:], FailureHandling.CONTINUE_ON_FAILURE)
-
 WebUI.click(findTestObject('Object Repository/Admin_Portal/Register/div_Register'), FailureHandling.CONTINUE_ON_FAILURE)
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/Register/i_arrow_drop_down'), FailureHandling.CONTINUE_ON_FAILURE)

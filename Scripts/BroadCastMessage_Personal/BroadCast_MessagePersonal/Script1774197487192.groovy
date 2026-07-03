@@ -17,12 +17,10 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.callTestCase(findTestCase('Admin_Page/Admin_page'), [:], FailureHandling.STOP_ON_FAILURE)
+WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/div_Broadcast Message'), 
+    5)
 
-WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/Page_Pay.aw/div_Broadcast Message'), 
-    0)
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/div_Broadcast Message'))
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/Page_Pay.aw/div_Broadcast Message'))
-
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/Page_Pay.aw/div_Personal User'))
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/div_Personal User'))
 

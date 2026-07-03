@@ -17,8 +17,6 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.callTestCase(findTestCase('BroadCastMessage_Personal/BroadCast_MessagePersonal'), [:], FailureHandling.STOP_ON_FAILURE)
-
 WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/div_upload                                 Upload'))
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCastMessage_Personal/div_download                               _7f796f'))

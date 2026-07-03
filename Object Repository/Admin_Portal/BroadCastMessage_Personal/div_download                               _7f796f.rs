@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//div[@id='pay-aw']/div[6]/div/div/div[2]/a/div</value>
+         <value>//*/text()[normalize-space(.)='Download Sample File']/parent::*</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>6669af69-4f38-4ea2-8e8b-716f3045f0f6</webElementGuid>
+      <webElementGuid>1c7bc06b-c450-4fc2-aaa8-ab1b9cb8feb2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +31,7 @@
       <name>class</name>
       <type>Main</type>
       <value>v-btn__content</value>
-      <webElementGuid>a7cd0b10-a346-4195-b784-7b007e19e405</webElementGuid>
+      <webElementGuid>98d6ba16-1515-4208-a845-d695679e76c6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -41,7 +41,7 @@
       <value>download 
                                             Download Sample File
                                         </value>
-      <webElementGuid>8154251a-5b61-4434-81fb-652be820e3d3</webElementGuid>
+      <webElementGuid>0fb93700-ddc2-43c1-b138-541670201a1a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -49,7 +49,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;pay-aw&quot;)/div[@class=&quot;v-dialog__content v-dialog__content--active&quot;]/div[@class=&quot;v-dialog v-dialog--active&quot;]/div[@class=&quot;v-card v-sheet theme--light&quot;]/div[@class=&quot;v-card__text&quot;]/a[@class=&quot;v-btn v-btn--small theme--light light&quot;]/div[@class=&quot;v-btn__content&quot;]</value>
-      <webElementGuid>7ff5a4e3-dbfb-46c8-b793-fea0f0400177</webElementGuid>
+      <webElementGuid>62b175ef-9181-43b9-883b-154ba6392877</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -57,7 +57,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='pay-aw']/div[6]/div/div/div[2]/a/div</value>
-      <webElementGuid>f31aedde-9266-4ac2-8c0c-70bccaaebea4</webElementGuid>
+      <webElementGuid>c9b18620-b60d-43b1-b0c7-e3f1b83e6d1a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -65,7 +65,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Upload'])[1]/following::div[2]</value>
-      <webElementGuid>e9944f43-cee7-4b5a-b73f-bb8391018a42</webElementGuid>
+      <webElementGuid>12ae21ab-da23-40f7-9588-1ae596aabbe0</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -73,7 +73,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Please stand by'])[1]/following::div[12]</value>
-      <webElementGuid>18ec27ba-645b-4d47-adc1-eecaf61bcf4b</webElementGuid>
+      <webElementGuid>363713cc-85af-42aa-bf23-8ea95f878c8f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -81,7 +81,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Cancel'])[1]/preceding::div[4]</value>
-      <webElementGuid>9876872f-0f0b-439f-9a16-69330705b377</webElementGuid>
+      <webElementGuid>b6bad6b9-58e5-469e-a00a-2ee08d3c9287</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -89,7 +89,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Download Sample File']/parent::*</value>
-      <webElementGuid>23b72910-7150-491d-b18e-25148f428019</webElementGuid>
+      <webElementGuid>a5ab2da5-f81f-4308-a11d-3f8a3734be2f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -97,7 +97,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//a/div</value>
-      <webElementGuid>baf84929-e4ba-4b4b-bb2f-28bbd72c9741</webElementGuid>
+      <webElementGuid>efeba5ee-2cac-43d8-8efb-093bdab4a16f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -109,6 +109,6 @@
                                         ' or . = 'download 
                                             Download Sample File
                                         ')]</value>
-      <webElementGuid>7c55965e-743c-4b18-943c-990c591e3e17</webElementGuid>
+      <webElementGuid>50922576-9152-4643-8057-4100dc3661eb</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

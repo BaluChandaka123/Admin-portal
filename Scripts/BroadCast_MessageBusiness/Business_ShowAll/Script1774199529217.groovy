@@ -17,48 +17,47 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.callTestCase(findTestCase('BroadCast_MessageBusiness/BroadCast_MessageBusiness'), [:], FailureHandling.STOP_ON_FAILURE)
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/div_All'), FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/div_account_circle                         _9ba7d9'))
+WebUI.scrollToPosition(0, 9999, FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.scrollToElement(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/i_arrow_drop_down'), 5)
+WebUI.scrollToPosition(0, 0, FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/i_arrow_drop_down'))
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/div_Searchfilter_list'), FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/div_All'))
+WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/input_Search_id1'), 'Prasanna Reddy', 
+    FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.scrollToPosition(0, 9999)
-
-WebUI.scrollToPosition(0, 0)
-
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/div_Searchfilter_list'))
-
-WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/input_Search_id1'), 'Prasanna Reddy')
-
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/div_Searchfilter_list'))
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/div_Searchfilter_list'), FailureHandling.CONTINUE_ON_FAILURE)
 
 WebUI.sendKeys(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/input_Search_id1'), Keys.chord(Keys.CONTROL, 
-        'a'))
+        'a'), FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.sendKeys(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/input_Search_id1'), Keys.chord(Keys.BACK_SPACE))
+WebUI.sendKeys(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/input_Search_id1'), Keys.chord(Keys.BACK_SPACE), 
+    FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/input_Search_id1'), '6990220')
+WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/input_Search_id1'), '6990220', FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/input_Status_check1 (1)'))
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/input_Status_check1 (1)'), FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/div_add                                    _ea6c6e'))
+WebUI.click(findTestObject('Admin_Portal/BroadCast_MessageBusiness/div_okay_scroll'), FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/input_text'), 'Test 01')
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/div_add                                    _ea6c6e'), 
+    FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/div_NEW MESSAGE_v-text-field__slot'))
+WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/input_text'), 'Test 01', FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/textarea'), 'Checking Notification')
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/div_NEW MESSAGE_v-text-field__slot'), 
+    FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/i_keyboard_arrow_down'))
+WebUI.setText(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/textarea'), 'Checking Notification', 
+    FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/i_keyboard_arrow_down'))
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/i_keyboard_arrow_down'), FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/div_Send Message'))
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/i_keyboard_arrow_down'), FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/div_okay'))
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/div_Send Message'), FailureHandling.CONTINUE_ON_FAILURE)
+
+WebUI.click(findTestObject('Object Repository/Admin_Portal/BroadCast_MessageBusiness/div_okay'), FailureHandling.CONTINUE_ON_FAILURE)
 

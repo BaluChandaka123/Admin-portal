@@ -7,11 +7,10 @@
    <selectorCollection>
       <entry>
          <key>CSS</key>
-         <value></value>
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//div[@id='pay-aw']/div[7]/main/div/div/div[2]/div/div/div/div[6]/a</value>
+         <value>//a[contains(text(),'EMPLOYEES')]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +22,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>1e5fd5d1-a234-4b06-b52a-23d7d40582ab</webElementGuid>
+      <webElementGuid>4a066a12-ebb2-483e-bbbe-c5ca08ca5b78</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -31,7 +30,7 @@
       <name>href</name>
       <type>Main</type>
       <value>/search/vendor/outlets/employees?queryString=29750</value>
-      <webElementGuid>843e4709-3848-4c3d-8609-4db7e577a0b5</webElementGuid>
+      <webElementGuid>47669b86-52ee-4a25-a5da-c6959962e745</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +38,7 @@
       <name>class</name>
       <type>Main</type>
       <value>v-tabs__item</value>
-      <webElementGuid>2bb3ea79-9ff9-4867-9d84-2288ada419c5</webElementGuid>
+      <webElementGuid>40efaae6-7bb0-4923-b9df-fa09076df1ae</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +46,7 @@
       <name>data-previous-position</name>
       <type>Main</type>
       <value>static</value>
-      <webElementGuid>49d288fb-9606-4fc1-b654-7e54906f8c2e</webElementGuid>
+      <webElementGuid>6a301451-57f3-4286-9f52-25e6bc0fa11a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -55,7 +54,7 @@
       <name>text</name>
       <type>Main</type>
       <value> EMPLOYEES</value>
-      <webElementGuid>9cd55452-c2a3-4e53-a7d9-09bd8f39a936</webElementGuid>
+      <webElementGuid>66c5bde2-8ce4-42cd-a8fe-8eb8f595a595</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +62,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;v-tabs&quot;]/div[@class=&quot;v-tabs__bar theme--light white&quot;]/div[@class=&quot;v-tabs__wrapper&quot;]/div[@class=&quot;v-tabs__container v-tabs__container--grow&quot;]/div[@class=&quot;v-tabs__div&quot;]/a[@class=&quot;v-tabs__item&quot;]</value>
-      <webElementGuid>343d65d6-ea47-4d9e-b018-9310db27b486</webElementGuid>
+      <webElementGuid>d4a519fd-c2a5-49d4-a894-7b1dc24e5c60</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -71,7 +70,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='pay-aw']/div[7]/main/div/div/div[2]/div/div/div/div[6]/a</value>
-      <webElementGuid>dc3f1e74-6c63-4052-b58b-ea83fdc45eea</webElementGuid>
+      <webElementGuid>5e3525d2-82ae-41dd-9c87-6da3d643b6b8</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +78,7 @@
       <name>xpath:link</name>
       <type>Main</type>
       <value>//a[contains(text(),'EMPLOYEES')]</value>
-      <webElementGuid>19e2a8bc-004c-4691-9889-6c9c668dd48d</webElementGuid>
+      <webElementGuid>36329bc5-3f39-4368-a6d7-eff559d7c108</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +86,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='DELIVERY'])[1]/following::a[1]</value>
-      <webElementGuid>8cb852d2-1e5a-411a-8128-2dac4829389b</webElementGuid>
+      <webElementGuid>87a0e5f2-6d46-416a-8110-10f07d0bdd85</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,7 +94,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='CONTACT'])[1]/following::a[2]</value>
-      <webElementGuid>a57b1df3-9dc4-4d34-82a9-a467e042e77f</webElementGuid>
+      <webElementGuid>a1400810-a3e0-49b8-9dae-b11ac76104c3</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -103,7 +102,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='HOLIDAYS'])[1]/preceding::a[1]</value>
-      <webElementGuid>59b5be20-606f-4902-9073-d55dea4c7f36</webElementGuid>
+      <webElementGuid>408914a7-0c42-4cf4-b796-caeaf3ff9252</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -111,7 +110,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='MARKET PLACE'])[1]/preceding::a[2]</value>
-      <webElementGuid>53836b1f-8ab0-4f5f-b7d6-dc3b2cd207bb</webElementGuid>
+      <webElementGuid>d16ec857-3b82-47dd-bc0c-12d4c84c16ab</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -119,7 +118,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='EMPLOYEES']/parent::*</value>
-      <webElementGuid>24afe645-6ba3-4b2e-8de4-816c95b01ee7</webElementGuid>
+      <webElementGuid>bd88214c-6d68-46b9-9ccd-552de1a36d04</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -127,7 +126,7 @@
       <name>xpath:href</name>
       <type>Main</type>
       <value>//a[contains(@href, '/search/vendor/outlets/employees?queryString=29750')]</value>
-      <webElementGuid>6aa5fd13-4c9a-4a63-a6dd-95f2ac223fdf</webElementGuid>
+      <webElementGuid>dcb1c065-72d5-43f4-8bce-c5417b4f1585</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -135,7 +134,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div/div[6]/a</value>
-      <webElementGuid>ab3ca435-8de5-4ae2-809e-af4200967b8d</webElementGuid>
+      <webElementGuid>b06b4b86-a9e8-4b33-adea-e143d94fa5eb</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -143,6 +142,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//a[@href = '/search/vendor/outlets/employees?queryString=29750' and (text() = ' EMPLOYEES' or . = ' EMPLOYEES')]</value>
-      <webElementGuid>a8376796-6bc1-4748-981a-a353f5d85a6f</webElementGuid>
+      <webElementGuid>1979dcfa-aced-4a2b-a008-22fa5db72d58</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

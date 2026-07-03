@@ -17,8 +17,6 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.callTestCase(findTestCase('Search/01Search_page'), [:], FailureHandling.STOP_ON_FAILURE)
-
 WebUI.click(findTestObject('Object Repository/Admin_Portal/VendorTime/Location_Employees/i_arrow_drop_down'))
 
 WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/VendorTime/Location_Employees/div_Location Employees'), 
@@ -30,8 +28,7 @@ WebUI.setText(findTestObject('Object Repository/Admin_Portal/VendorTime/Location
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/VendorTime/Location_Employees/div_Search'))
 
-WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/VendorTime/Location_Employees/td_2975001'), 
-    10)
+WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/VendorTime/Location_Employees/td_2975001'), 10)
 
 WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/VendorTime/Location_Employees/td_Partner Vendor Parent ( 2975 )'), 
     10)
@@ -42,8 +39,7 @@ WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/Vendor
 WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/VendorTime/Location_Employees/td_Partner Vendor Owner'), 
     10)
 
-WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/VendorTime/Location_Employees/td_manager'), 
-    10)
+WebUI.verifyElementPresent(findTestObject('Object Repository/Admin_Portal/VendorTime/Location_Employees/td_manager'), 10)
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/VendorTime/Location_Employees/i_arrow_right_alt'))
 

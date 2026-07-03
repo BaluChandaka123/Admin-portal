@@ -11,7 +11,7 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//div[@id='pay-aw']/div[22]/main/div/div/div[4]/div/div/div/div/div/div/div[2]/b</value>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='Preview'])[1]/following::b[2]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +23,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>b</value>
-      <webElementGuid>170a5729-6bb0-4bf2-9171-8f66a135f359</webElementGuid>
+      <webElementGuid>615adf8c-acc4-43cb-8cf2-ee5f50a75b87</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -32,7 +32,7 @@
       <type>Main</type>
       <value>Catalogue Type:
                                                         BULK PAYMENT</value>
-      <webElementGuid>e581e7d1-b996-41c0-b892-ed0bce8da5d5</webElementGuid>
+      <webElementGuid>25d2f807-01a6-4d35-b519-b6e815a7e06e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -40,7 +40,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;pay-aw&quot;)/div[@class=&quot;application--wrap&quot;]/main[@class=&quot;v-content&quot;]/div[@class=&quot;v-content__wrap&quot;]/div[@class=&quot;container fluid&quot;]/div[@class=&quot;flex xs12&quot;]/div[@class=&quot;v-card v-sheet theme--light white&quot;]/div[@class=&quot;layout row wrap align-center&quot;]/div[@class=&quot;flex xs12 md6&quot;]/div[@class=&quot;v-card v-card--flat v-sheet theme--light&quot;]/div[@class=&quot;v-card__text&quot;]/div[@class=&quot;container fluid&quot;]/div[2]/b[1]</value>
-      <webElementGuid>993dec71-ed7b-4082-8eda-b55c20fac892</webElementGuid>
+      <webElementGuid>6f32c908-c2e2-4e26-b347-179a5473f9ae</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -48,7 +48,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='pay-aw']/div[22]/main/div/div/div[4]/div/div/div/div/div/div/div[2]/b</value>
-      <webElementGuid>09ccf152-0ab8-4558-82f9-ed60faed3543</webElementGuid>
+      <webElementGuid>2f524167-f285-4985-b6a6-cc6cc5d9f219</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -56,7 +56,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Preview'])[1]/following::b[2]</value>
-      <webElementGuid>0f2df940-4270-43f2-adad-2d6d13630c8d</webElementGuid>
+      <webElementGuid>2ef95527-5786-4b96-ac88-6b0459846df4</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -64,7 +64,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/b</value>
-      <webElementGuid>eacdf685-fe78-4f9a-8276-ececb9d4737a</webElementGuid>
+      <webElementGuid>446ffb67-1bbf-4296-9e87-ef511dac8fa5</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -74,6 +74,6 @@
       <value>//b[(text() = 'Catalogue Type:
                                                         BULK PAYMENT' or . = 'Catalogue Type:
                                                         BULK PAYMENT')]</value>
-      <webElementGuid>e1725980-880e-4980-8965-066378ad5757</webElementGuid>
+      <webElementGuid>03aed971-ecd7-44f4-bdb2-7ed3138573af</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

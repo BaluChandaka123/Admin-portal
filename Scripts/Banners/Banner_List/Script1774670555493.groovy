@@ -17,7 +17,7 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.callTestCase(findTestCase('Banners/Banners'), [:], FailureHandling.CONTINUE_ON_FAILURE)
+WebUI.callTestCase(findTestCase('Banners/Banners'), [:], FailureHandling.STOP_ON_FAILURE)
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/Banners/Banners_List/i_chevron_right'), FailureHandling.CONTINUE_ON_FAILURE)
 
@@ -146,7 +146,7 @@ WebUI.click(findTestObject('Object Repository/Admin_Portal/Banners/Banners_List/
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/Banners/Banners_List/div_PREVIOUS'), FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.waitForElementClickable(findTestObject('Admin_Portal/Banners/Banners_List/div_PREVIOUS'), 5)
+WebUI.waitForElementClickable(findTestObject('Admin_Portal/Banners/Banners_List/div_PREVIOUS'), 5, FailureHandling.CONTINUE_ON_FAILURE)
 
 WebUI.click(findTestObject('Object Repository/Admin_Portal/Banners/Banners_List/div_PREVIOUS_1'), FailureHandling.CONTINUE_ON_FAILURE)
 

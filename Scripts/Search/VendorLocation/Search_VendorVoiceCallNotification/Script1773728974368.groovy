@@ -17,8 +17,6 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.callTestCase(findTestCase('Search/VendorLocation/Search_VendorLocation'), [:], FailureHandling.CONTINUE_ON_FAILURE)
-
 WebUI.verifyElementPresent(findTestObject('Admin_Portal/Vendor_Voice_call_notififcation/a_Voice Call Notification'), 10, 
     FailureHandling.CONTINUE_ON_FAILURE)
 

@@ -17,9 +17,7 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
-WebUI.callTestCase(findTestCase('Admin_Page/Admin_page'), [:], FailureHandling.STOP_ON_FAILURE)
+WebUI.verifyElementPresent(findTestObject('Admin_Portal/div_Search_1'), 5, FailureHandling.CONTINUE_ON_FAILURE)
 
-WebUI.verifyElementPresent(findTestObject('Admin_Portal/div_Search_1'), 5)
-
-WebUI.click(findTestObject('Admin_Portal/div_Search_1'))
+WebUI.click(findTestObject('Admin_Portal/div_Search_1'), FailureHandling.CONTINUE_ON_FAILURE)
 

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Business_supervisor_Add</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d2d53ae6-c523-4dd8-8132-0fd39f7a6e83</testCaseGuid>
+</TestCaseEntity>
